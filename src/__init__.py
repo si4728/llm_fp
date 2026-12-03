@@ -1,1 +1,0 @@
-"""Function delegation project package."""
