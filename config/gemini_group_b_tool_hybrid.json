@@ -1,0 +1,32 @@
+{
+  "experiment_id": "FD-GEMINI-B",
+  "run_id": "group-b-tool-hybrid-gemini-3-5-flash-lite-001",
+  "phase": "main",
+  "experimental_group": "B",
+  "execution_mode": "hybrid",
+  "prompt_version": "hybrid-v3",
+  "case_file": "cases/delegation_improved_cases.json",
+  "raw_dir": "results/raw",
+  "repeats": 5,
+  "shuffle_seed": 42,
+  "skip_failed_on_resume": false,
+  "models": [
+    {
+      "model": "gemini-3.5-flash-lite",
+      "provider": "gemini",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+      "requests_per_minute": 10,
+      "max_retries": 5,
+      "max_retry_delay_seconds": 60,
+      "timeout": 180
+    }
+  ],
+  "quality_thresholds": {
+    "oracle_correctness_min": 0.85,
+    "validator_accuracy_min": 0.85,
+    "validator_false_positive_rate_max": 0.10,
+    "error_rate_max": 0.05,
+    "consistency_mean_min": 0.90,
+    "repeats_per_case_min": 5
+  }
+}

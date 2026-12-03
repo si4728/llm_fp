@@ -1,0 +1,24 @@
+{
+  "experiment_id": "FD-QWEN3-14B-A",
+  "run_id": "group-a-llm-only-qwen3-14b-q4-k-m-001",
+  "phase": "main",
+  "experimental_group": "A",
+  "execution_mode": "llm_only",
+  "prompt_version": "v5",
+  "case_file": "cases/delegation_improved_cases.json",
+  "raw_dir": "results/raw",
+  "repeats": 5,
+  "shuffle_seed": 42,
+  "skip_failed_on_resume": false,
+  "models": [{
+    "model": "qwen3-14b-q4-k-m",
+    "provider": "llama_cpp",
+    "model_path": "/home/onbranding/access/access/llm/models/Qwen3-14B-Q4_K_M.gguf",
+    "n_ctx": 4096,
+    "n_gpu_layers": 0,
+    "n_threads": 10,
+    "n_batch": 128,
+    "timeout": 600
+  }],
+  "quality_thresholds": {"oracle_correctness_min":0.85,"validator_accuracy_min":0.85,"validator_false_positive_rate_max":0.10,"error_rate_max":0.05,"consistency_mean_min":0.90,"repeats_per_case_min":5}
+}
