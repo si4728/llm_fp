@@ -1,0 +1,60 @@
+{
+  "evaluation_use": "development_probe",
+  "source": "Exposed v3 C02 cases; no new independent test claim",
+  "repeats": 1,
+  "policies": [
+    "legacy",
+    "input-contracts-v1"
+  ],
+  "wordings": [
+    "original_request",
+    "without_sign_phrase"
+  ],
+  "pairs": [
+    {
+      "pair_id": "N3-C02-01",
+      "payload": {
+        "a": 255,
+        "b": 15
+      },
+      "original_request": "a/b를 계산하세요. 정수 몫이 아니라 부호를 유지한 JSON 숫자를 반환하세요.",
+      "without_sign_phrase": "a/b를 계산하세요. 정수 몫이 아니라 JSON 숫자를 반환하세요."
+    },
+    {
+      "pair_id": "N3-C02-02",
+      "payload": {
+        "a": -117,
+        "b": 16
+      },
+      "original_request": "a/b를 계산하세요. 정수 몫이 아니라 부호를 유지한 JSON 숫자를 반환하세요.",
+      "without_sign_phrase": "a/b를 계산하세요. 정수 몫이 아니라 JSON 숫자를 반환하세요."
+    },
+    {
+      "pair_id": "N3-C02-03",
+      "payload": {
+        "a": 9,
+        "b": 128
+      },
+      "original_request": "a/b를 계산하세요. 정수 몫이 아니라 부호를 유지한 JSON 숫자를 반환하세요.",
+      "without_sign_phrase": "a/b를 계산하세요. 정수 몫이 아니라 JSON 숫자를 반환하세요."
+    },
+    {
+      "pair_id": "N3-C02-04",
+      "payload": {
+        "a": 0,
+        "b": -27
+      },
+      "original_request": "a/b를 계산하세요. 정수 몫이 아니라 부호를 유지한 JSON 숫자를 반환하세요.",
+      "without_sign_phrase": "a/b를 계산하세요. 정수 몫이 아니라 JSON 숫자를 반환하세요."
+    },
+    {
+      "pair_id": "N3-C02-05",
+      "payload": {
+        "a": -145,
+        "b": -16
+      },
+      "original_request": "a/b를 계산하세요. 정수 몫이 아니라 부호를 유지한 JSON 숫자를 반환하세요.",
+      "without_sign_phrase": "a/b를 계산하세요. 정수 몫이 아니라 JSON 숫자를 반환하세요."
+    }
+  ]
+}

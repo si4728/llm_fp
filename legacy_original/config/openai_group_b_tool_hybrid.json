@@ -1,0 +1,39 @@
+{
+  "experiment_id": "FD-OPENAI-B",
+  "run_id": "group-b-tool-hybrid-openai-gpt-6-luna-001",
+  "phase": "main",
+  "experimental_group": "B",
+  "execution_mode": "hybrid",
+  "prompt_version": "hybrid-v3",
+  "case_file": "cases/delegation_improved_cases.json",
+  "raw_dir": "results/raw",
+  "repeats": 5,
+  "shuffle_seed": 42,
+  "skip_failed_on_resume": false,
+  "models": [
+    {
+      "model": "gpt-6-luna",
+      "provider": "openai",
+      "base_url": "https://api.openai.com/v1",
+      "api": "responses",
+      "max_retries": 5,
+      "max_retry_delay_seconds": 60,
+      "retry_jitter_seconds": 0.25,
+      "timeout": 180,
+      "reasoning_effort": "none",
+      "verbosity": "low",
+      "send_temperature": false,
+      "use_json_object": false,
+      "minimum_completion_tokens": 512,
+      "openai_request_delay_seconds": 0
+    }
+  ],
+  "quality_thresholds": {
+    "oracle_correctness_min": 0.85,
+    "validator_accuracy_min": 0.85,
+    "validator_false_positive_rate_max": 0.1,
+    "error_rate_max": 0.05,
+    "consistency_mean_min": 0.9,
+    "repeats_per_case_min": 5
+  }
+}

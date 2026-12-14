@@ -1,0 +1,127 @@
+{
+  "experiment_id": "ROUTER-INPUT-CONTRACTS-D-v1",
+  "phase": "main",
+  "experimental_group": "D",
+  "execution_mode": "adaptive",
+  "prompt_version": "adaptive-router-contracts-v1",
+  "distinct_models_required": true,
+  "repeats": 5,
+  "shuffle_seed": 42,
+  "skip_failed_on_resume": false,
+  "models": [
+    {
+      "model": "openai-gpt-6-luna__to__qwen2.5:3b",
+      "adaptive_disabled_tools": [
+        "count_unicode",
+        "count_non_space",
+        "sorted_unique"
+      ],
+      "router_model": {
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "base_url": "https://api.openai.com/v1",
+        "api": "responses",
+        "max_retries": 5,
+        "max_retry_delay_seconds": 60,
+        "retry_jitter_seconds": 0.25,
+        "timeout": 180,
+        "reasoning_effort": "none",
+        "verbosity": "low",
+        "send_temperature": true,
+        "use_json_object": false,
+        "minimum_completion_tokens": 512,
+        "openai_request_delay_seconds": 0,
+        "structured_outputs": true,
+        "use_response_format": true,
+        "strict_schema": true,
+        "temperature": 0
+      },
+      "executor_model": {
+        "model": "qwen2.5:3b",
+        "provider": "ollama",
+        "base_url": "http://127.0.0.1:11434",
+        "timeout": 180,
+        "structured_outputs": true,
+        "num_ctx": 4096,
+        "seed": 42,
+        "top_p": 1
+      },
+      "validator_model": {
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "base_url": "https://api.openai.com/v1",
+        "api": "responses",
+        "max_retries": 5,
+        "max_retry_delay_seconds": 60,
+        "retry_jitter_seconds": 0.25,
+        "timeout": 180,
+        "reasoning_effort": "none",
+        "verbosity": "low",
+        "send_temperature": true,
+        "use_json_object": false,
+        "minimum_completion_tokens": 512,
+        "openai_request_delay_seconds": 0,
+        "structured_outputs": true,
+        "use_response_format": true,
+        "strict_schema": true,
+        "temperature": 0
+      }
+    },
+    {
+      "model": "qwen2.5:3b__to__openai-gpt-6-luna",
+      "adaptive_disabled_tools": [
+        "count_unicode",
+        "count_non_space",
+        "sorted_unique"
+      ],
+      "router_model": {
+        "model": "qwen2.5:3b",
+        "provider": "ollama",
+        "base_url": "http://127.0.0.1:11434",
+        "timeout": 180,
+        "structured_outputs": true,
+        "num_ctx": 4096,
+        "seed": 42,
+        "top_p": 1
+      },
+      "executor_model": {
+        "model": "gpt-6-luna",
+        "provider": "openai",
+        "base_url": "https://api.openai.com/v1",
+        "api": "responses",
+        "max_retries": 5,
+        "max_retry_delay_seconds": 60,
+        "retry_jitter_seconds": 0.25,
+        "timeout": 180,
+        "reasoning_effort": "none",
+        "verbosity": "low",
+        "send_temperature": true,
+        "use_json_object": false,
+        "minimum_completion_tokens": 512,
+        "openai_request_delay_seconds": 0,
+        "structured_outputs": true,
+        "use_response_format": true,
+        "strict_schema": true,
+        "temperature": 0
+      },
+      "validator_model": {
+        "model": "qwen2.5:3b",
+        "provider": "ollama",
+        "base_url": "http://127.0.0.1:11434",
+        "timeout": 180,
+        "structured_outputs": true,
+        "num_ctx": 4096,
+        "seed": 42,
+        "top_p": 1
+      }
+    }
+  ],
+  "quality_thresholds": {
+    "oracle_correctness_min": 0.85,
+    "validator_accuracy_min": 0.85,
+    "validator_false_positive_rate_max": 0.1,
+    "error_rate_max": 0.05,
+    "consistency_mean_min": 0.9,
+    "repeats_per_case_min": 5
+  }
+}

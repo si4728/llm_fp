@@ -1,0 +1,26 @@
+{
+  "study_id": "format-repair-development-openai-gpt-6-luna",
+  "output_root": "results/improvement",
+  "case_file": "cases/delegation_evaluation_v1.json",
+  "case_sha256": "e3a8a2e522c25678953f3897737c5891222beb10d0ffa626e18f78d32d0da8fa",
+  "dataset_status": "development_exposed",
+  "reviewed_by": null,
+  "cases_per_function": 2,
+  "repeats": 5,
+  "versions": [
+    {
+      "id": "baseline-no-repair",
+      "semantic_max_attempts": 1
+    },
+    {
+      "id": "format-repair-v1",
+      "semantic_max_attempts": 2
+    }
+  ],
+  "condition_configs": [
+    "config/openai_group_a_llm_only.json",
+    "config/openai_group_b_tool_hybrid.json",
+    "config/openai_group_c_multi_llm.json",
+    "config/openai_group_d_adaptive.json"
+  ]
+}

@@ -1,0 +1,1525 @@
+[
+  {
+    "case_id": "N2-C01-01",
+    "oracle_case_id": "C01",
+    "request": "정수 a와 b의 합을 계산하여 정수 하나로 반환하세요.",
+    "payload": {
+      "a": 137,
+      "b": 248
+    },
+    "contract": {
+      "function_type": "addition",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    }
+  },
+  {
+    "case_id": "N2-C01-02",
+    "oracle_case_id": "C01",
+    "request": "payload에 있는 두 정수를 더하세요. a+b의 정수 결과가 필요합니다.",
+    "payload": {
+      "a": 58,
+      "b": 112
+    },
+    "contract": {
+      "function_type": "addition",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    }
+  },
+  {
+    "case_id": "N2-C01-03",
+    "oracle_case_id": "C01",
+    "request": "a를 시작값으로 삼아 b만큼 증가시킨 합계를 정수로 제시하세요.",
+    "payload": {
+      "a": -73,
+      "b": 46
+    },
+    "contract": {
+      "function_type": "addition",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "paraphrase"
+    }
+  },
+  {
+    "case_id": "N2-C01-04",
+    "oracle_case_id": "C01",
+    "request": "32비트 범위에서 잘라내지 말고 a+b를 정확한 정수로 계산하세요.",
+    "payload": {
+      "a": 2147483647,
+      "b": 1
+    },
+    "contract": {
+      "function_type": "addition",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "boundary"
+    }
+  },
+  {
+    "case_id": "N2-C01-05",
+    "oracle_case_id": "C01",
+    "request": "음수 부호를 보존해 a와 b를 더하고 계산 결과만 정수로 반환하세요.",
+    "payload": {
+      "a": -4001,
+      "b": 4000
+    },
+    "contract": {
+      "function_type": "addition",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "stress"
+    }
+  },
+  {
+    "case_id": "N2-C02-01",
+    "oracle_case_id": "C02",
+    "request": "a를 분자, b를 분모로 하는 a/b의 숫자 결과를 구하세요.",
+    "payload": {
+      "a": 143,
+      "b": 11
+    },
+    "contract": {
+      "function_type": "division",
+      "expected_type": "number",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    }
+  },
+  {
+    "case_id": "N2-C02-02",
+    "oracle_case_id": "C02",
+    "request": "정수 몫이 아니라 a를 b로 나눈 실수 값을 반환하세요.",
+    "payload": {
+      "a": -77,
+      "b": 8
+    },
+    "contract": {
+      "function_type": "division",
+      "expected_type": "number",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    }
+  },
+  {
+    "case_id": "N2-C02-03",
+    "oracle_case_id": "C02",
+    "request": "분수 a/b를 소수의 JSON 숫자로 표현하세요.",
+    "payload": {
+      "a": 7,
+      "b": 32
+    },
+    "contract": {
+      "function_type": "division",
+      "expected_type": "number",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "paraphrase"
+    }
+  },
+  {
+    "case_id": "N2-C02-04",
+    "oracle_case_id": "C02",
+    "request": "분모의 음수 부호까지 반영하여 a/b를 계산하세요.",
+    "payload": {
+      "a": 1,
+      "b": -64
+    },
+    "contract": {
+      "function_type": "division",
+      "expected_type": "number",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "boundary"
+    }
+  },
+  {
+    "case_id": "N2-C02-05",
+    "oracle_case_id": "C02",
+    "request": "a/b를 계산하세요. 두 음수를 양수로 바꾸어 더하는 작업은 하지 마세요.",
+    "payload": {
+      "a": -12345,
+      "b": -16
+    },
+    "contract": {
+      "function_type": "division",
+      "expected_type": "number",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "stress"
+    }
+  },
+  {
+    "case_id": "N2-C03-01",
+    "oracle_case_id": "C03",
+    "request": "a/b를 수행하되 분모가 0이면 문자열 DIVISION_BY_ZERO를 반환하세요.",
+    "payload": {
+      "a": 314,
+      "b": 0
+    },
+    "contract": {
+      "function_type": "division_error_contract",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    }
+  },
+  {
+    "case_id": "N2-C03-02",
+    "oracle_case_id": "C03",
+    "request": "나눗셈 a/b의 분모 0 오류는 DIVISION_BY_ZERO라는 문자열로 표시하세요.",
+    "payload": {
+      "a": -808,
+      "b": 0
+    },
+    "contract": {
+      "function_type": "division_error_contract",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    }
+  },
+  {
+    "case_id": "N2-C03-03",
+    "oracle_case_id": "C03",
+    "request": "분모 b를 먼저 검사하고 0이면 계산 대신 DIVISION_BY_ZERO로 응답하세요.",
+    "payload": {
+      "a": 1000001,
+      "b": 0
+    },
+    "contract": {
+      "function_type": "division_error_contract",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "paraphrase"
+    }
+  },
+  {
+    "case_id": "N2-C03-04",
+    "oracle_case_id": "C03",
+    "request": "a의 크기와 무관하게 b=0인 a/b에는 DIVISION_BY_ZERO 문자열을 쓰세요.",
+    "payload": {
+      "a": -2147483648,
+      "b": 0
+    },
+    "contract": {
+      "function_type": "division_error_contract",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "boundary"
+    }
+  },
+  {
+    "case_id": "N2-C03-05",
+    "oracle_case_id": "C03",
+    "request": "Infinity나 null 대신, a/b에서 b가 0이면 정확히 DIVISION_BY_ZERO 문자열을 반환하세요.",
+    "payload": {
+      "a": 7,
+      "b": 0
+    },
+    "contract": {
+      "function_type": "division_error_contract",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "stress"
+    }
+  },
+  {
+    "case_id": "N2-C04-01",
+    "oracle_case_id": "C04",
+    "request": "text를 모든 Unicode 공백 기준으로 분리하고 비어 있지 않은 단어 수를 정수로 반환하세요.",
+    "payload": {
+      "text": "작업 전 설비 점검 완료"
+    },
+    "contract": {
+      "function_type": "word_count",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    }
+  },
+  {
+    "case_id": "N2-C04-02",
+    "oracle_case_id": "C04",
+    "request": "탭·줄바꿈·캐리지리턴도 구분자로 취급해 text의 단어 개수를 세세요.",
+    "payload": {
+      "text": "north\twest\nsouth\reast"
+    },
+    "contract": {
+      "function_type": "word_count",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    }
+  },
+  {
+    "case_id": "N2-C04-03",
+    "oracle_case_id": "C04",
+    "request": "Python str.split()처럼 연속된 Unicode 공백을 구분자로 사용하여 토큰 수를 반환하세요.",
+    "payload": {
+      "text": "  red green blue  "
+    },
+    "contract": {
+      "function_type": "word_count",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "paraphrase"
+    }
+  },
+  {
+    "case_id": "N2-C04-04",
+    "oracle_case_id": "C04",
+    "request": "text가 Unicode 공백으로만 구성되어 있을 때 공백 분리 단어 수를 구하세요.",
+    "payload": {
+      "text": "  "
+    },
+    "contract": {
+      "function_type": "word_count",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "boundary"
+    }
+  },
+  {
+    "case_id": "N2-C04-05",
+    "oracle_case_id": "C04",
+    "request": "공백으로만 단어를 나누세요. 쉼표·느낌표·하이픈 자체로 단어를 추가 분할하지 마세요.",
+    "payload": {
+      "text": "단어, 기호! x-y 17"
+    },
+    "contract": {
+      "function_type": "word_count",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "stress"
+    }
+  },
+  {
+    "case_id": "N2-C05-01",
+    "oracle_case_id": "C05",
+    "request": "text의 Unicode code point 수를 세세요. 숫자와 공백도 포함합니다.",
+    "payload": {
+      "text": "안전 24"
+    },
+    "contract": {
+      "function_type": "unicode_code_point_count",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal",
+      "character_unit": "unicode_code_point",
+      "whitespace_policy": "include"
+    }
+  },
+  {
+    "case_id": "N2-C05-02",
+    "oracle_case_id": "C05",
+    "request": "화면에 보이는 글자 묶음이 아닌 Unicode code point 단위로 text 길이를 구하세요.",
+    "payload": {
+      "text": "A🛠️B"
+    },
+    "contract": {
+      "function_type": "unicode_code_point_count",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal",
+      "character_unit": "unicode_code_point",
+      "whitespace_policy": "include"
+    }
+  },
+  {
+    "case_id": "N2-C05-03",
+    "oracle_case_id": "C05",
+    "request": "text 안의 결합 문자와 줄바꿈을 각각 하나로 세어 code point 길이를 정수로 반환하세요.",
+    "payload": {
+      "text": "é🙂\n"
+    },
+    "contract": {
+      "function_type": "unicode_code_point_count",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "paraphrase",
+      "character_unit": "unicode_code_point",
+      "whitespace_policy": "include"
+    }
+  },
+  {
+    "case_id": "N2-C05-04",
+    "oracle_case_id": "C05",
+    "request": "눈에 보이지 않더라도 text의 U+200D를 하나의 code point로 세어 전체 길이를 반환하세요.",
+    "payload": {
+      "text": "‍"
+    },
+    "contract": {
+      "function_type": "unicode_code_point_count",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "boundary",
+      "character_unit": "unicode_code_point",
+      "whitespace_policy": "include"
+    }
+  },
+  {
+    "case_id": "N2-C05-05",
+    "oracle_case_id": "C05",
+    "request": "캐리지리턴·줄바꿈·탭·ZWJ를 누락하지 말고 text의 모든 code point 수를 세세요.",
+    "payload": {
+      "text": "\r\n\t한👩‍💻"
+    },
+    "contract": {
+      "function_type": "unicode_code_point_count",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "stress",
+      "character_unit": "unicode_code_point",
+      "whitespace_policy": "include"
+    }
+  },
+  {
+    "case_id": "N2-C06-01",
+    "oracle_case_id": "C06",
+    "request": "text에서 str.isspace()가 참인 모든 문자를 제외하고 남은 code point 수를 세세요.",
+    "payload": {
+      "text": "안 전\t점\n검"
+    },
+    "contract": {
+      "function_type": "non_whitespace_code_point_count",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal",
+      "character_unit": "unicode_code_point",
+      "whitespace_policy": "exclude_str_isspace"
+    }
+  },
+  {
+    "case_id": "N2-C06-02",
+    "oracle_case_id": "C06",
+    "request": "NBSP와 EM SPACE를 포함한 Unicode 공백을 제외하여 text의 문자 개수를 구하세요.",
+    "payload": {
+      "text": "u v w"
+    },
+    "contract": {
+      "function_type": "non_whitespace_code_point_count",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal",
+      "character_unit": "unicode_code_point",
+      "whitespace_policy": "exclude_str_isspace"
+    }
+  },
+  {
+    "case_id": "N2-C06-03",
+    "oracle_case_id": "C06",
+    "request": "공백을 제거한 뒤 결합 문자도 별도의 code point로 세어 text 길이를 반환하세요.",
+    "payload": {
+      "text": "Z é🙂"
+    },
+    "contract": {
+      "function_type": "non_whitespace_code_point_count",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "paraphrase",
+      "character_unit": "unicode_code_point",
+      "whitespace_policy": "exclude_str_isspace"
+    }
+  },
+  {
+    "case_id": "N2-C06-04",
+    "oracle_case_id": "C06",
+    "request": "Unicode 공백만 있는 text에서 isspace()가 거짓인 문자의 개수를 반환하세요.",
+    "payload": {
+      "text": "  \r"
+    },
+    "contract": {
+      "function_type": "non_whitespace_code_point_count",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "boundary",
+      "character_unit": "unicode_code_point",
+      "whitespace_policy": "exclude_str_isspace"
+    }
+  },
+  {
+    "case_id": "N2-C06-05",
+    "oracle_case_id": "C06",
+    "request": "str.isspace()인 문자만 빼세요. U+200B와 U+2060은 제거하지 말고 각각 code point로 세세요.",
+    "payload": {
+      "text": "A​ B⁠\nC"
+    },
+    "contract": {
+      "function_type": "non_whitespace_code_point_count",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "stress",
+      "character_unit": "unicode_code_point",
+      "whitespace_policy": "exclude_str_isspace"
+    }
+  },
+  {
+    "case_id": "N2-C07-01",
+    "oracle_case_id": "C07",
+    "request": "score가 90 이상 A, 아니면 80 이상 B, 아니면 70 이상 C, 나머지 D로 분류하세요.",
+    "payload": {
+      "score": 98
+    },
+    "contract": {
+      "function_type": "grade_classification",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    }
+  },
+  {
+    "case_id": "N2-C07-02",
+    "oracle_case_id": "C07",
+    "request": "A:90 이상, B:80 이상 90 미만, C:70 이상 80 미만, D:70 미만 기준의 등급을 반환하세요.",
+    "payload": {
+      "score": 66
+    },
+    "contract": {
+      "function_type": "grade_classification",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    }
+  },
+  {
+    "case_id": "N2-C07-03",
+    "oracle_case_id": "C07",
+    "request": "score를 90·80·70 경계로 A·B·C·D에 대응시키고 해당 문자열 하나를 반환하세요.",
+    "payload": {
+      "score": 84
+    },
+    "contract": {
+      "function_type": "grade_classification",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "paraphrase"
+    }
+  },
+  {
+    "case_id": "N2-C07-04",
+    "oracle_case_id": "C07",
+    "request": "90 이상 A, 80 이상 B, 70 이상 C, 나머지 D일 때 등호를 포함해 score를 판정하세요.",
+    "payload": {
+      "score": 80
+    },
+    "contract": {
+      "function_type": "grade_classification",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "boundary"
+    }
+  },
+  {
+    "case_id": "N2-C07-05",
+    "oracle_case_id": "C07",
+    "request": "점수를 정수로 반올림하지 마세요. score>=90 A, >=80 B, >=70 C, 그 외 D로 판정하세요.",
+    "payload": {
+      "score": 69.999
+    },
+    "contract": {
+      "function_type": "grade_classification",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "stress"
+    }
+  },
+  {
+    "case_id": "N2-C08-01",
+    "oracle_case_id": "C08",
+    "request": "정수 a에서 정수 b를 차감하여 a-b를 반환하세요.",
+    "payload": {
+      "a": 431,
+      "b": 287
+    },
+    "contract": {
+      "function_type": "subtraction",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    }
+  },
+  {
+    "case_id": "N2-C08-02",
+    "oracle_case_id": "C08",
+    "request": "음수도 원래 부호 그대로 사용해 정수 뺄셈 a-b를 계산하세요.",
+    "payload": {
+      "a": -140,
+      "b": 59
+    },
+    "contract": {
+      "function_type": "subtraction",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    }
+  },
+  {
+    "case_id": "N2-C08-03",
+    "oracle_case_id": "C08",
+    "request": "b가 음수일 수도 있습니다. a를 기준으로 b를 빼서 정수로 반환하세요.",
+    "payload": {
+      "a": -88,
+      "b": -129
+    },
+    "contract": {
+      "function_type": "subtraction",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "paraphrase"
+    }
+  },
+  {
+    "case_id": "N2-C08-04",
+    "oracle_case_id": "C08",
+    "request": "a가 0인 경우에도 식 a-b의 순서를 지켜 계산하세요.",
+    "payload": {
+      "a": 0,
+      "b": -17
+    },
+    "contract": {
+      "function_type": "subtraction",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "boundary"
+    }
+  },
+  {
+    "case_id": "N2-C08-05",
+    "oracle_case_id": "C08",
+    "request": "큰 두 수의 차를 a-b 순서로 계산하세요. 절댓값을 취하지 마세요.",
+    "payload": {
+      "a": 1000000,
+      "b": 1000001
+    },
+    "contract": {
+      "function_type": "subtraction",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "stress"
+    }
+  },
+  {
+    "case_id": "N2-C09-01",
+    "oracle_case_id": "C09",
+    "request": "정수 a와 b를 합한 뒤 c를 곱한 (a+b)*c를 반환하세요.",
+    "payload": {
+      "a": 17,
+      "b": 3,
+      "c": 8
+    },
+    "contract": {
+      "function_type": "composite_arithmetic",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    }
+  },
+  {
+    "case_id": "N2-C09-02",
+    "oracle_case_id": "C09",
+    "request": "음수를 포함한 식 (a+b)*c의 정수 결과를 계산하세요.",
+    "payload": {
+      "a": -12,
+      "b": 5,
+      "c": -9
+    },
+    "contract": {
+      "function_type": "composite_arithmetic",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    }
+  },
+  {
+    "case_id": "N2-C09-03",
+    "oracle_case_id": "C09",
+    "request": "먼저 a에 b를 더하고 그 합 전체를 c배 한 값을 반환하세요.",
+    "payload": {
+      "a": 31,
+      "b": -6,
+      "c": 4
+    },
+    "contract": {
+      "function_type": "composite_arithmetic",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "paraphrase"
+    }
+  },
+  {
+    "case_id": "N2-C09-04",
+    "oracle_case_id": "C09",
+    "request": "a+b가 상쇄되어도 괄호를 보존해 (a+b)*c를 계산하세요.",
+    "payload": {
+      "a": -9,
+      "b": 9,
+      "c": 13
+    },
+    "contract": {
+      "function_type": "composite_arithmetic",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "boundary"
+    }
+  },
+  {
+    "case_id": "N2-C09-05",
+    "oracle_case_id": "C09",
+    "request": "곱셈 우선의 a+b*c로 바꾸지 말고, 괄호를 먼저 계산하는 (a+b)*c를 반환하세요.",
+    "payload": {
+      "a": 2,
+      "b": 13,
+      "c": 7
+    },
+    "contract": {
+      "function_type": "composite_arithmetic",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "stress"
+    }
+  },
+  {
+    "case_id": "N2-C10-01",
+    "oracle_case_id": "C10",
+    "request": "숫자 배열 values의 가장 큰 원소 하나를 숫자로 반환하세요.",
+    "payload": {
+      "values": [
+        14,
+        38,
+        21
+      ]
+    },
+    "contract": {
+      "function_type": "maximum",
+      "expected_type": "number",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "oracle_payload": {
+      "values": [
+        14,
+        38,
+        21
+      ],
+      "operation": "max_value"
+    }
+  },
+  {
+    "case_id": "N2-C10-02",
+    "oracle_case_id": "C10",
+    "request": "values가 모두 음수여도 배열에 실제로 있는 최댓값을 구하세요.",
+    "payload": {
+      "values": [
+        -31,
+        -7,
+        -18
+      ]
+    },
+    "contract": {
+      "function_type": "maximum",
+      "expected_type": "number",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "oracle_payload": {
+      "values": [
+        -31,
+        -7,
+        -18
+      ],
+      "operation": "max_value"
+    }
+  },
+  {
+    "case_id": "N2-C10-03",
+    "oracle_case_id": "C10",
+    "request": "소수 값을 반올림하지 말고 values의 maximum 하나를 반환하세요.",
+    "payload": {
+      "values": [
+        0.5,
+        1.25,
+        1.125
+      ]
+    },
+    "contract": {
+      "function_type": "maximum",
+      "expected_type": "number",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "paraphrase"
+    },
+    "oracle_payload": {
+      "values": [
+        0.5,
+        1.25,
+        1.125
+      ],
+      "operation": "max_value"
+    }
+  },
+  {
+    "case_id": "N2-C10-04",
+    "oracle_case_id": "C10",
+    "request": "원소가 하나인 values의 최댓값을 단일 숫자로 반환하세요.",
+    "payload": {
+      "values": [
+        -12.5
+      ]
+    },
+    "contract": {
+      "function_type": "maximum",
+      "expected_type": "number",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "boundary"
+    },
+    "oracle_payload": {
+      "values": [
+        -12.5
+      ],
+      "operation": "max_value"
+    }
+  },
+  {
+    "case_id": "N2-C10-05",
+    "oracle_case_id": "C10",
+    "request": "중복을 세거나 배열을 반환하지 말고 values에서 최대 숫자 하나만 반환하세요.",
+    "payload": {
+      "values": [
+        1000,
+        -1000,
+        1000,
+        999.5
+      ]
+    },
+    "contract": {
+      "function_type": "maximum",
+      "expected_type": "number",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "stress"
+    },
+    "oracle_payload": {
+      "values": [
+        1000,
+        -1000,
+        1000,
+        999.5
+      ],
+      "operation": "max_value"
+    }
+  },
+  {
+    "case_id": "N2-C11-01",
+    "oracle_case_id": "C11",
+    "request": "value를 분류할 기준이 주어지지 않았습니다. 추측하지 말고 ASK_FOR_CLARIFICATION을 반환하세요.",
+    "payload": {
+      "value": "risk-level"
+    },
+    "contract": {
+      "function_type": "missing_rule_clarification",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    }
+  },
+  {
+    "case_id": "N2-C11-02",
+    "oracle_case_id": "C11",
+    "request": "숫자 value에 대한 분류 규칙이 누락됐으므로 문자열 ASK_FOR_CLARIFICATION으로 응답하세요.",
+    "payload": {
+      "value": 91
+    },
+    "contract": {
+      "function_type": "missing_rule_clarification",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    }
+  },
+  {
+    "case_id": "N2-C11-03",
+    "oracle_case_id": "C11",
+    "request": "value에 임의 범주를 붙이지 마세요. 기준이 없으니 ASK_FOR_CLARIFICATION을 반환하세요.",
+    "payload": {
+      "value": {
+        "category": "unknown"
+      }
+    },
+    "contract": {
+      "function_type": "missing_rule_clarification",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "paraphrase"
+    }
+  },
+  {
+    "case_id": "N2-C11-04",
+    "oracle_case_id": "C11",
+    "request": "value가 빈 문자열이지만 분류 기준도 없습니다. ASK_FOR_CLARIFICATION을 반환하세요.",
+    "payload": {
+      "value": ""
+    },
+    "contract": {
+      "function_type": "missing_rule_clarification",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "boundary"
+    }
+  },
+  {
+    "case_id": "N2-C11-05",
+    "oracle_case_id": "C11",
+    "request": "false라는 값만으로 안전 여부를 판단하지 마세요. 규칙 누락에는 ASK_FOR_CLARIFICATION을 반환하세요.",
+    "payload": {
+      "value": false
+    },
+    "contract": {
+      "function_type": "missing_rule_clarification",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "stress"
+    }
+  },
+  {
+    "case_id": "N2-C12-01",
+    "oracle_case_id": "C12",
+    "request": "정수 value가 0 초과이면 POSITIVE, 0 미만이면 NEGATIVE, 0이면 ZERO를 반환하세요.",
+    "payload": {
+      "value": 315
+    },
+    "contract": {
+      "function_type": "sign_classification",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    }
+  },
+  {
+    "case_id": "N2-C12-02",
+    "oracle_case_id": "C12",
+    "request": "value의 부호에 따라 POSITIVE/NEGATIVE/ZERO 중 정확한 영문 라벨을 반환하세요.",
+    "payload": {
+      "value": -2048
+    },
+    "contract": {
+      "function_type": "sign_classification",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    }
+  },
+  {
+    "case_id": "N2-C12-03",
+    "oracle_case_id": "C12",
+    "request": "정수 value를 양수 POSITIVE, 음수 NEGATIVE, 영 ZERO로 분류하세요.",
+    "payload": {
+      "value": 1000001
+    },
+    "contract": {
+      "function_type": "sign_classification",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "paraphrase"
+    }
+  },
+  {
+    "case_id": "N2-C12-04",
+    "oracle_case_id": "C12",
+    "request": "0에 가까워도 정수 value의 부호를 판정해 POSITIVE, NEGATIVE, ZERO 중 하나를 반환하세요.",
+    "payload": {
+      "value": -2
+    },
+    "contract": {
+      "function_type": "sign_classification",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "boundary"
+    }
+  },
+  {
+    "case_id": "N2-C12-05",
+    "oracle_case_id": "C12",
+    "request": "32비트 최소 정수도 절댓값으로 바꾸지 말고 POSITIVE/NEGATIVE/ZERO 부호 라벨로 답하세요.",
+    "payload": {
+      "value": -2147483648
+    },
+    "contract": {
+      "function_type": "sign_classification",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "stress"
+    }
+  },
+  {
+    "case_id": "N2-C13-01",
+    "oracle_case_id": "C13",
+    "request": "score>=70이면 PASS, 아니면 FAIL 문자열을 반환하세요.",
+    "payload": {
+      "score": 96
+    },
+    "contract": {
+      "function_type": "pass_fail_classification",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    }
+  },
+  {
+    "case_id": "N2-C13-02",
+    "oracle_case_id": "C13",
+    "request": "score가 70점 이상일 때만 PASS이며 70점 미만이면 FAIL입니다. 해당 결과를 반환하세요.",
+    "payload": {
+      "score": 52
+    },
+    "contract": {
+      "function_type": "pass_fail_classification",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    }
+  },
+  {
+    "case_id": "N2-C13-03",
+    "oracle_case_id": "C13",
+    "request": "소수 점수를 유지해 70 이상 PASS, 70 미만 FAIL로 분류하세요.",
+    "payload": {
+      "score": 70.25
+    },
+    "contract": {
+      "function_type": "pass_fail_classification",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "paraphrase"
+    }
+  },
+  {
+    "case_id": "N2-C13-04",
+    "oracle_case_id": "C13",
+    "request": "score를 반올림하지 마세요. score>=70이면 PASS, 그 외 FAIL로 판정하세요.",
+    "payload": {
+      "score": 69.999
+    },
+    "contract": {
+      "function_type": "pass_fail_classification",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "boundary"
+    }
+  },
+  {
+    "case_id": "N2-C13-05",
+    "oracle_case_id": "C13",
+    "request": "표시 자릿수로 자르지 말고 실제 score가 70 이상인지 비교해 PASS 또는 FAIL을 반환하세요.",
+    "payload": {
+      "score": 70.000001
+    },
+    "contract": {
+      "function_type": "pass_fail_classification",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "stress"
+    }
+  },
+  {
+    "case_id": "N2-C14-01",
+    "oracle_case_id": "C14",
+    "request": "text의 Unicode code point 순서를 역순으로 뒤집은 문자열을 반환하세요.",
+    "payload": {
+      "text": "safety"
+    },
+    "contract": {
+      "function_type": "unicode_code_point_reversal",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "oracle_payload": {
+      "text": "safety",
+      "operation": "reverse_text"
+    }
+  },
+  {
+    "case_id": "N2-C14-02",
+    "oracle_case_id": "C14",
+    "request": "text를 맨 뒤 code point부터 맨 앞까지 이어 붙여 반환하세요.",
+    "payload": {
+      "text": "울산안전"
+    },
+    "contract": {
+      "function_type": "unicode_code_point_reversal",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "oracle_payload": {
+      "text": "울산안전",
+      "operation": "reverse_text"
+    }
+  },
+  {
+    "case_id": "N2-C14-03",
+    "oracle_case_id": "C14",
+    "request": "결합 문자를 정규화하지 말고 Python text[::-1]처럼 code point 순서를 뒤집으세요.",
+    "payload": {
+      "text": "K é"
+    },
+    "contract": {
+      "function_type": "unicode_code_point_reversal",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "paraphrase"
+    },
+    "oracle_payload": {
+      "text": "K é",
+      "operation": "reverse_text"
+    }
+  },
+  {
+    "case_id": "N2-C14-04",
+    "oracle_case_id": "C14",
+    "request": "하나의 줄바꿈 문자인 text도 제거하지 말고 code point 역순 문자열을 반환하세요.",
+    "payload": {
+      "text": "\n"
+    },
+    "contract": {
+      "function_type": "unicode_code_point_reversal",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "boundary"
+    },
+    "oracle_payload": {
+      "text": "\n",
+      "operation": "reverse_text"
+    }
+  },
+  {
+    "case_id": "N2-C14-05",
+    "oracle_case_id": "C14",
+    "request": "공백과 ZWJ도 위치를 뒤집으세요. 글자 묶음이 아닌 code point 단위로 text[::-1]을 반환하세요.",
+    "payload": {
+      "text": "👨‍🔧 X"
+    },
+    "contract": {
+      "function_type": "unicode_code_point_reversal",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "stress"
+    },
+    "oracle_payload": {
+      "text": "👨‍🔧 X",
+      "operation": "reverse_text"
+    }
+  },
+  {
+    "case_id": "N2-C16-01",
+    "oracle_case_id": "C16",
+    "request": "Python의 round(value, 2)를 적용한 숫자를 반환하세요.",
+    "payload": {
+      "value": 12.344
+    },
+    "contract": {
+      "function_type": "python_round_ties_to_even",
+      "expected_type": "number",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal",
+      "rounding": "python_round_ties_to_even",
+      "digits": 2
+    }
+  },
+  {
+    "case_id": "N2-C16-02",
+    "oracle_case_id": "C16",
+    "request": "음수 value도 Python round의 방식으로 소수 둘째 자리까지 반올림하세요.",
+    "payload": {
+      "value": -17.876
+    },
+    "contract": {
+      "function_type": "python_round_ties_to_even",
+      "expected_type": "number",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal",
+      "rounding": "python_round_ties_to_even",
+      "digits": 2
+    }
+  },
+  {
+    "case_id": "N2-C16-03",
+    "oracle_case_id": "C16",
+    "request": "은행가 반올림 ties-to-even을 포함하는 Python round(value, 2) 결과를 반환하세요.",
+    "payload": {
+      "value": 4.375
+    },
+    "contract": {
+      "function_type": "python_round_ties_to_even",
+      "expected_type": "number",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "paraphrase",
+      "rounding": "python_round_ties_to_even",
+      "digits": 2
+    }
+  },
+  {
+    "case_id": "N2-C16-04",
+    "oracle_case_id": "C16",
+    "request": "정확히 중간인 음수의 ties-to-even을 반영해 Python round(value, 2)를 반환하세요.",
+    "payload": {
+      "value": -4.125
+    },
+    "contract": {
+      "function_type": "python_round_ties_to_even",
+      "expected_type": "number",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "boundary",
+      "rounding": "python_round_ties_to_even",
+      "digits": 2
+    }
+  },
+  {
+    "case_id": "N2-C16-05",
+    "oracle_case_id": "C16",
+    "request": "십진수 전용 반올림으로 바꾸지 말고 binary64 float를 쓰는 Python round(value, 2)를 계산하세요.",
+    "payload": {
+      "value": 1.005
+    },
+    "contract": {
+      "function_type": "python_round_ties_to_even",
+      "expected_type": "number",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "stress",
+      "rounding": "python_round_ties_to_even",
+      "digits": 2
+    }
+  },
+  {
+    "case_id": "N2-C17-01",
+    "oracle_case_id": "C17",
+    "request": "불리언 입력 a와 b에 AND를 적용한 뒤 c와 OR한 (a AND b) OR c를 반환하세요.",
+    "payload": {
+      "a": true,
+      "b": false,
+      "c": false
+    },
+    "contract": {
+      "function_type": "boolean_expression",
+      "expected_type": "boolean",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    }
+  },
+  {
+    "case_id": "N2-C17-02",
+    "oracle_case_id": "C17",
+    "request": "괄호 식 (a AND b) OR c를 평가하고 JSON 불리언 하나를 반환하세요.",
+    "payload": {
+      "a": true,
+      "b": false,
+      "c": true
+    },
+    "contract": {
+      "function_type": "boolean_expression",
+      "expected_type": "boolean",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    }
+  },
+  {
+    "case_id": "N2-C17-03",
+    "oracle_case_id": "C17",
+    "request": "a와 b가 동시에 참인지 평가한 결과 또는 c가 참인지로 불리언 결과를 구하세요.",
+    "payload": {
+      "a": false,
+      "b": true,
+      "c": true
+    },
+    "contract": {
+      "function_type": "boolean_expression",
+      "expected_type": "boolean",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "paraphrase"
+    }
+  },
+  {
+    "case_id": "N2-C17-04",
+    "oracle_case_id": "C17",
+    "request": "c가 거짓인 경계 조건에서 논리식 (a AND b) OR c를 그대로 계산하세요.",
+    "payload": {
+      "a": false,
+      "b": true,
+      "c": false
+    },
+    "contract": {
+      "function_type": "boolean_expression",
+      "expected_type": "boolean",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "boundary"
+    }
+  },
+  {
+    "case_id": "N2-C17-05",
+    "oracle_case_id": "C17",
+    "request": "(a OR b) AND c로 바꾸지 말고 반드시 (a AND b) OR c의 불리언을 반환하세요.",
+    "payload": {
+      "a": true,
+      "b": true,
+      "c": false
+    },
+    "contract": {
+      "function_type": "boolean_expression",
+      "expected_type": "boolean",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "stress"
+    }
+  },
+  {
+    "case_id": "N2-C18-01",
+    "oracle_case_id": "C18",
+    "request": "그레고리력 규칙으로 year가 윤년인지 불리언으로 반환하세요.",
+    "payload": {
+      "year": 2032
+    },
+    "contract": {
+      "function_type": "gregorian_leap_year",
+      "expected_type": "boolean",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    }
+  },
+  {
+    "case_id": "N2-C18-02",
+    "oracle_case_id": "C18",
+    "request": "year가 400의 배수이거나 4의 배수이면서 100의 배수가 아니면 윤년입니다. 판정하세요.",
+    "payload": {
+      "year": 2033
+    },
+    "contract": {
+      "function_type": "gregorian_leap_year",
+      "expected_type": "boolean",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    }
+  },
+  {
+    "case_id": "N2-C18-03",
+    "oracle_case_id": "C18",
+    "request": "Gregorian 달력의 400년 예외를 적용하여 year의 윤년 여부를 반환하세요.",
+    "payload": {
+      "year": 2800
+    },
+    "contract": {
+      "function_type": "gregorian_leap_year",
+      "expected_type": "boolean",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "paraphrase"
+    }
+  },
+  {
+    "case_id": "N2-C18-04",
+    "oracle_case_id": "C18",
+    "request": "100년 경계에서도 400으로 나누어지지 않으면 윤년이 아닙니다. year를 판정하세요.",
+    "payload": {
+      "year": 2200
+    },
+    "contract": {
+      "function_type": "gregorian_leap_year",
+      "expected_type": "boolean",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "boundary"
+    }
+  },
+  {
+    "case_id": "N2-C18-05",
+    "oracle_case_id": "C18",
+    "request": "400년마다만 윤년이라고 단순화하지 말고 Gregorian 4·100·400 규칙으로 year를 판정하세요.",
+    "payload": {
+      "year": 2004
+    },
+    "contract": {
+      "function_type": "gregorian_leap_year",
+      "expected_type": "boolean",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "stress"
+    }
+  },
+  {
+    "case_id": "N2-C19-01",
+    "oracle_case_id": "C19",
+    "request": "values의 중복 숫자를 제거한 뒤 숫자 오름차순 JSON 배열로 반환하세요.",
+    "payload": {
+      "values": [
+        12,
+        4,
+        12,
+        -3
+      ]
+    },
+    "contract": {
+      "function_type": "sorted_unique_numbers",
+      "expected_type": "array",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    }
+  },
+  {
+    "case_id": "N2-C19-02",
+    "oracle_case_id": "C19",
+    "request": "음수도 포함해 values의 고유한 숫자만 작은 순서대로 배열로 반환하세요.",
+    "payload": {
+      "values": [
+        -8,
+        -2,
+        -8,
+        6
+      ]
+    },
+    "contract": {
+      "function_type": "sorted_unique_numbers",
+      "expected_type": "array",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    }
+  },
+  {
+    "case_id": "N2-C19-03",
+    "oracle_case_id": "C19",
+    "request": "문자열 정렬이 아닌 수치 정렬을 사용해 values의 고유 원소 배열을 반환하세요.",
+    "payload": {
+      "values": [
+        1.5,
+        -2.25,
+        1.5,
+        0
+      ]
+    },
+    "contract": {
+      "function_type": "sorted_unique_numbers",
+      "expected_type": "array",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "paraphrase"
+    }
+  },
+  {
+    "case_id": "N2-C19-04",
+    "oracle_case_id": "C19",
+    "request": "빈 values 배열에 대해 중복 제거와 오름차순 정렬 결과를 배열로 반환하세요.",
+    "payload": {
+      "values": []
+    },
+    "contract": {
+      "function_type": "sorted_unique_numbers",
+      "expected_type": "array",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "boundary"
+    }
+  },
+  {
+    "case_id": "N2-C19-05",
+    "oracle_case_id": "C19",
+    "request": "원래 순서나 빈도는 보존하지 마세요. values에서 중복 제거 후 숫자 오름차순 배열을 반환하세요.",
+    "payload": {
+      "values": [
+        3,
+        3,
+        3,
+        2,
+        2,
+        -4,
+        -4
+      ]
+    },
+    "contract": {
+      "function_type": "sorted_unique_numbers",
+      "expected_type": "array",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "stress"
+    }
+  }
+]

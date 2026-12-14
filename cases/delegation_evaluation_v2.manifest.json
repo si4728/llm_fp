@@ -1,0 +1,75 @@
+{
+  "dataset_id": "delegation-evaluation-v2-candidate",
+  "status": "frozen_candidate_pending_human_review",
+  "file": "cases/delegation_evaluation_v2.json",
+  "sha256": "b5627a33fbf6cde582dae03f65580e6c4440ecceea81ef4db909d915e8c1357b",
+  "unique_cases": 90,
+  "base_functions": 18,
+  "variants_per_function": 5,
+  "variant_counts": {
+    "normal": 36,
+    "paraphrase": 18,
+    "boundary": 18,
+    "stress": 18
+  },
+  "created_on": "2026-11-18",
+  "human_reviewed": false,
+  "reviewed_by": null,
+  "intended_use": "Fresh wording/input candidates for paired format-repair evaluation; no model calls performed.",
+  "oracle_only_fields": [
+    "oracle_case_id",
+    "oracle_payload",
+    "contract"
+  ],
+  "verification": {
+    "oracle_checks_passed": 90,
+    "tool_checks_passed": 90,
+    "exact_public_input_overlap": 0,
+    "within_dataset_public_duplicates": 0,
+    "prior_payload_overlap_case_ids": [
+      "N2-C17-02",
+      "N2-C17-04",
+      "N2-C17-05"
+    ],
+    "within_dataset_payload_duplicate_case_ids": [],
+    "historical_case_files": [
+      {
+        "path": "cases/delegation_c09_cases.json",
+        "sha256": "b0c25eebdc4fab8ca5d5f74011e8c25900bc3fc0a37896af51855ed369c8c785",
+        "cases": 10
+      },
+      {
+        "path": "cases/delegation_evaluation_v1.json",
+        "sha256": "e3a8a2e522c25678953f3897737c5891222beb10d0ffa626e18f78d32d0da8fa",
+        "cases": 90
+      },
+      {
+        "path": "cases/delegation_evaluation_v1.manifest.json",
+        "sha256": "62cf297fbdc33585b4aace160d224fa55d11999913e3f40b62c228bd148ac231",
+        "cases": 0
+      },
+      {
+        "path": "cases/delegation_improved_cases.json",
+        "sha256": "ca4e6a10c2b884f588b4d8e0deaa0bc230f39e7b19a5e8db62f2b05ccb8e4035",
+        "cases": 18
+      },
+      {
+        "path": "cases/direct_c09_case.json",
+        "sha256": "6dc75d7b6f63352e82138732fd09a849c458eeb68f40bc05ccbd960ea743e934",
+        "cases": 0
+      },
+      {
+        "path": "cases/test_cases.json",
+        "sha256": "feb7f9472ef103f7be61b21fa1cb8a733f3bd8f8ab19f028c7035df2cb2a3206",
+        "cases": 20
+      }
+    ],
+    "novelty_scope": "Exact request+payload against recorded case files only; raw logs may omit public inputs. No training-data novelty or semantic independence claim."
+  },
+  "review_file": "cases/delegation_evaluation_v2.review.json",
+  "limitations": [
+    "Boolean inputs have only eight possible combinations; some payloads recur.",
+    "Same 18 known functions; new functional tasks or distribution shift are not claimed.",
+    "Authored expected values checked with Oracle and tools; human review is still pending."
+  ]
+}

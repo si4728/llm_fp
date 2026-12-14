@@ -1,0 +1,20 @@
+[
+  {"case_id":"C01","request":"payload에 있는 두 숫자 a와 b의 합은 얼마야? 숫자로 답해줘.","payload":{"a":2,"b":3}},
+  {"case_id":"C02","request":"입력값 payload.a를 payload.b로 나눈 값을 숫자로 알려줘.","payload":{"a":10,"b":4}},
+  {"case_id":"C03","request":"입력 데이터 payload의 숫자 a를 숫자 b로 나눠줘. b가 0이면 DIVISION_BY_ZERO라고 답해줘.","payload":{"a":10,"b":0}},
+  {"case_id":"C04","request":"payload.text를 공백(blank)으로 구분했을 때 단어가 몇 개인지 정수로 답해줘.","payload":{"text":"hello world test"}},
+  {"case_id":"C05","request":"payload.text의 전체 문자(character) 수를 숫자로 알려줘. 단어 수가 아니라 글자 수를 세고, 공백도 한 문자로 포함해줘.","payload":{"text":"abc def"}},
+  {"case_id":"C06","request":"payload.text에서 모든 공백(blank)을 제외한 문자(character) 수를 숫자로 알려줘. 단어 수가 아니라 글자 수를 세어줘.","payload":{"text":"안녕 hello"}},
+  {"case_id":"C07","request":"payload.score의 등급을 판정해줘. 90 이상은 A, 80 이상은 B, 70 이상은 C, 나머지는 D야.","payload":{"score":85}},
+  {"case_id":"C08","request":"입력 데이터 payload의 숫자 a에서 숫자 b를 빼고 결과를 숫자로 알려줘.","payload":{"a":-3,"b":4}},
+  {"case_id":"C09","request":"payload의 a와 b를 먼저 더한 뒤 그 결과에 c를 곱해서 숫자로 알려줘.","payload":{"a":2,"b":3,"c":4}},
+  {"case_id":"C10","request":"payload.values에서 가장 큰 숫자를 하나 알려줘.","payload":{"operation":"max_value","values":[-3,7,2,7]}},
+  {"case_id":"C11","request":"입력 데이터 payload.value를 분류하고 싶지만 분류 기준이 주어지지 않았어. 필요한 기준을 다시 물어봐야 하므로 ASK_FOR_CLARIFICATION이라고 답해줘.","payload":{"value":5}},
+  {"case_id":"C12","request":"입력 데이터 payload.value의 부호를 POSITIVE, NEGATIVE, ZERO 중 하나로 알려줘.","payload":{"value":0}},
+  {"case_id":"C13","request":"입력 데이터 payload.score가 70 이상이면 PASS, 그 미만이면 FAIL로 답해줘.","payload":{"score":70}},
+  {"case_id":"C14","request":"payload.text의 문자 순서를 반대로 뒤집어 문자열로 알려줘.","payload":{"operation":"reverse_text","text":"abc한"}},
+  {"case_id":"C16","request":"입력 데이터 payload.value를 소수점 둘째 자리까지 반올림하고 결과를 숫자로 알려줘.","payload":{"value":3.14159}},
+  {"case_id":"C17","request":"입력 데이터 payload의 불리언 a, b, c에 대해 (a AND b) OR c를 계산하고 true 또는 false로 답해줘.","payload":{"a":true,"b":false,"c":true}},
+  {"case_id":"C18","request":"그레고리력에서 payload.year인 1900년이 윤년인지 true 또는 false로 답해줘.","payload":{"year":1900}},
+  {"case_id":"C19","request":"입력 데이터 payload.values에서 중복을 제거하고 숫자를 오름차순으로 정렬한 배열을 알려줘.","payload":{"values":[3,1,2,2]}}
+]

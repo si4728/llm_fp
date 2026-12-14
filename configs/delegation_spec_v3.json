@@ -1,0 +1,991 @@
+{
+  "reviewed": false,
+  "reviewed_by": null,
+  "dataset_sha256": "6acf346dc3f3a1fe4de9d2a2c4a0ec6bcc959bd99e670719bc11354817fea6d4",
+  "rules": {
+    "N3-C01-01": {
+      "allowed_functions": [
+        "add"
+      ],
+      "arguments_by_function": {
+        "add": {
+          "a": 284,
+          "b": 619
+        }
+      }
+    },
+    "N3-C01-02": {
+      "allowed_functions": [
+        "add"
+      ],
+      "arguments_by_function": {
+        "add": {
+          "a": -157,
+          "b": 82
+        }
+      }
+    },
+    "N3-C01-03": {
+      "allowed_functions": [
+        "add"
+      ],
+      "arguments_by_function": {
+        "add": {
+          "a": -621,
+          "b": -349
+        }
+      }
+    },
+    "N3-C01-04": {
+      "allowed_functions": [
+        "add"
+      ],
+      "arguments_by_function": {
+        "add": {
+          "a": 1073741823,
+          "b": 3
+        }
+      }
+    },
+    "N3-C01-05": {
+      "allowed_functions": [
+        "add"
+      ],
+      "arguments_by_function": {
+        "add": {
+          "a": -7007,
+          "b": 7006
+        }
+      }
+    },
+    "N3-C02-01": {
+      "allowed_functions": [
+        "divide"
+      ],
+      "arguments_by_function": {
+        "divide": {
+          "a": 255,
+          "b": 15,
+          "zero_sentinel": false
+        }
+      }
+    },
+    "N3-C02-02": {
+      "allowed_functions": [
+        "divide"
+      ],
+      "arguments_by_function": {
+        "divide": {
+          "a": -117,
+          "b": 16,
+          "zero_sentinel": false
+        }
+      }
+    },
+    "N3-C02-03": {
+      "allowed_functions": [
+        "divide"
+      ],
+      "arguments_by_function": {
+        "divide": {
+          "a": 9,
+          "b": 128,
+          "zero_sentinel": false
+        }
+      }
+    },
+    "N3-C02-04": {
+      "allowed_functions": [
+        "divide"
+      ],
+      "arguments_by_function": {
+        "divide": {
+          "a": 0,
+          "b": -27,
+          "zero_sentinel": false
+        }
+      }
+    },
+    "N3-C02-05": {
+      "allowed_functions": [
+        "divide"
+      ],
+      "arguments_by_function": {
+        "divide": {
+          "a": -145,
+          "b": -16,
+          "zero_sentinel": false
+        }
+      }
+    },
+    "N3-C03-01": {
+      "allowed_functions": [
+        "divide"
+      ],
+      "arguments_by_function": {
+        "divide": {
+          "a": 77,
+          "b": 0,
+          "zero_sentinel": true
+        }
+      }
+    },
+    "N3-C03-02": {
+      "allowed_functions": [
+        "divide"
+      ],
+      "arguments_by_function": {
+        "divide": {
+          "a": -922,
+          "b": 0,
+          "zero_sentinel": true
+        }
+      }
+    },
+    "N3-C03-03": {
+      "allowed_functions": [
+        "divide"
+      ],
+      "arguments_by_function": {
+        "divide": {
+          "a": 2049,
+          "b": 0,
+          "zero_sentinel": true
+        }
+      }
+    },
+    "N3-C03-04": {
+      "allowed_functions": [
+        "divide"
+      ],
+      "arguments_by_function": {
+        "divide": {
+          "a": 0,
+          "b": 0,
+          "zero_sentinel": true
+        }
+      }
+    },
+    "N3-C03-05": {
+      "allowed_functions": [
+        "divide"
+      ],
+      "arguments_by_function": {
+        "divide": {
+          "a": -90001,
+          "b": 0,
+          "zero_sentinel": true
+        }
+      }
+    },
+    "N3-C04-01": {
+      "allowed_functions": [
+        "count_words"
+      ],
+      "arguments_by_function": {
+        "count_words": {
+          "text": "설비 가동 전에 잠금 상태 확인"
+        }
+      }
+    },
+    "N3-C04-02": {
+      "allowed_functions": [
+        "count_words"
+      ],
+      "arguments_by_function": {
+        "count_words": {
+          "text": "one\ttwo\nthree\rfour\ffive"
+        }
+      }
+    },
+    "N3-C04-03": {
+      "allowed_functions": [
+        "count_words"
+      ],
+      "arguments_by_function": {
+        "count_words": {
+          "text": "alpha beta gamma delta"
+        }
+      }
+    },
+    "N3-C04-04": {
+      "allowed_functions": [
+        "count_words"
+      ],
+      "arguments_by_function": {
+        "count_words": {
+          "text": " \t "
+        }
+      }
+    },
+    "N3-C04-05": {
+      "allowed_functions": [
+        "count_words"
+      ],
+      "arguments_by_function": {
+        "count_words": {
+          "text": "v1.2 a/b key=value 괄호(유지)"
+        }
+      }
+    },
+    "N3-C05-01": {
+      "allowed_functions": [
+        "count_unicode"
+      ],
+      "arguments_by_function": {
+        "count_unicode": {
+          "text": "보호구 7"
+        }
+      }
+    },
+    "N3-C05-02": {
+      "allowed_functions": [
+        "count_unicode"
+      ],
+      "arguments_by_function": {
+        "count_unicode": {
+          "text": "C⚙️D"
+        }
+      }
+    },
+    "N3-C05-03": {
+      "allowed_functions": [
+        "count_unicode"
+      ],
+      "arguments_by_function": {
+        "count_unicode": {
+          "text": "ö🦺\t"
+        }
+      }
+    },
+    "N3-C05-04": {
+      "allowed_functions": [
+        "count_unicode"
+      ],
+      "arguments_by_function": {
+        "count_unicode": {
+          "text": "⁠"
+        }
+      }
+    },
+    "N3-C05-05": {
+      "allowed_functions": [
+        "count_unicode"
+      ],
+      "arguments_by_function": {
+        "count_unicode": {
+          "text": "\t\n안👷‍🔧"
+        }
+      }
+    },
+    "N3-C06-01": {
+      "allowed_functions": [
+        "count_non_space"
+      ],
+      "arguments_by_function": {
+        "count_non_space": {
+          "text": "보 호\t구\n"
+        }
+      }
+    },
+    "N3-C06-02": {
+      "allowed_functions": [
+        "count_non_space"
+      ],
+      "arguments_by_function": {
+        "count_non_space": {
+          "text": "m n o"
+        }
+      }
+    },
+    "N3-C06-03": {
+      "allowed_functions": [
+        "count_non_space"
+      ],
+      "arguments_by_function": {
+        "count_non_space": {
+          "text": "Q ö🦺"
+        }
+      }
+    },
+    "N3-C06-04": {
+      "allowed_functions": [
+        "count_non_space"
+      ],
+      "arguments_by_function": {
+        "count_non_space": {
+          "text": "\u000b\f "
+        }
+      }
+    },
+    "N3-C06-05": {
+      "allowed_functions": [
+        "count_non_space"
+      ],
+      "arguments_by_function": {
+        "count_non_space": {
+          "text": "D‌ E﻿\nF"
+        }
+      }
+    },
+    "N3-C07-01": {
+      "allowed_functions": [
+        "classify_grade"
+      ],
+      "arguments_by_function": {
+        "classify_grade": {
+          "score": 93
+        }
+      }
+    },
+    "N3-C07-02": {
+      "allowed_functions": [
+        "classify_grade"
+      ],
+      "arguments_by_function": {
+        "classify_grade": {
+          "score": 62
+        }
+      }
+    },
+    "N3-C07-03": {
+      "allowed_functions": [
+        "classify_grade"
+      ],
+      "arguments_by_function": {
+        "classify_grade": {
+          "score": 86
+        }
+      }
+    },
+    "N3-C07-04": {
+      "allowed_functions": [
+        "classify_grade"
+      ],
+      "arguments_by_function": {
+        "classify_grade": {
+          "score": 70
+        }
+      }
+    },
+    "N3-C07-05": {
+      "allowed_functions": [
+        "classify_grade"
+      ],
+      "arguments_by_function": {
+        "classify_grade": {
+          "score": 79.999
+        }
+      }
+    },
+    "N3-C08-01": {
+      "allowed_functions": [
+        "subtract"
+      ],
+      "arguments_by_function": {
+        "subtract": {
+          "a": 922,
+          "b": 615
+        }
+      }
+    },
+    "N3-C08-02": {
+      "allowed_functions": [
+        "subtract"
+      ],
+      "arguments_by_function": {
+        "subtract": {
+          "a": -255,
+          "b": 87
+        }
+      }
+    },
+    "N3-C08-03": {
+      "allowed_functions": [
+        "subtract"
+      ],
+      "arguments_by_function": {
+        "subtract": {
+          "a": -201,
+          "b": -323
+        }
+      }
+    },
+    "N3-C08-04": {
+      "allowed_functions": [
+        "subtract"
+      ],
+      "arguments_by_function": {
+        "subtract": {
+          "a": 0,
+          "b": -29
+        }
+      }
+    },
+    "N3-C08-05": {
+      "allowed_functions": [
+        "subtract"
+      ],
+      "arguments_by_function": {
+        "subtract": {
+          "a": 2000000,
+          "b": 2000003
+        }
+      }
+    },
+    "N3-C09-01": {
+      "allowed_functions": [
+        "add_then_multiply"
+      ],
+      "arguments_by_function": {
+        "add_then_multiply": {
+          "a": 11,
+          "b": 7,
+          "c": 6
+        }
+      }
+    },
+    "N3-C09-02": {
+      "allowed_functions": [
+        "add_then_multiply"
+      ],
+      "arguments_by_function": {
+        "add_then_multiply": {
+          "a": -18,
+          "b": 4,
+          "c": -5
+        }
+      }
+    },
+    "N3-C09-03": {
+      "allowed_functions": [
+        "add_then_multiply"
+      ],
+      "arguments_by_function": {
+        "add_then_multiply": {
+          "a": 42,
+          "b": -17,
+          "c": 3
+        }
+      }
+    },
+    "N3-C09-04": {
+      "allowed_functions": [
+        "add_then_multiply"
+      ],
+      "arguments_by_function": {
+        "add_then_multiply": {
+          "a": -14,
+          "b": 14,
+          "c": 9
+        }
+      }
+    },
+    "N3-C09-05": {
+      "allowed_functions": [
+        "add_then_multiply"
+      ],
+      "arguments_by_function": {
+        "add_then_multiply": {
+          "a": 3,
+          "b": 12,
+          "c": 8
+        }
+      }
+    },
+    "N3-C10-01": {
+      "allowed_functions": [
+        "max_value"
+      ],
+      "arguments_by_function": {
+        "max_value": {
+          "values": [
+            23,
+            47,
+            19
+          ]
+        }
+      }
+    },
+    "N3-C10-02": {
+      "allowed_functions": [
+        "max_value"
+      ],
+      "arguments_by_function": {
+        "max_value": {
+          "values": [
+            -44,
+            -9,
+            -25
+          ]
+        }
+      }
+    },
+    "N3-C10-03": {
+      "allowed_functions": [
+        "max_value"
+      ],
+      "arguments_by_function": {
+        "max_value": {
+          "values": [
+            0.375,
+            1.625,
+            1.5
+          ]
+        }
+      }
+    },
+    "N3-C10-04": {
+      "allowed_functions": [
+        "max_value"
+      ],
+      "arguments_by_function": {
+        "max_value": {
+          "values": [
+            -6.25
+          ]
+        }
+      }
+    },
+    "N3-C10-05": {
+      "allowed_functions": [
+        "max_value"
+      ],
+      "arguments_by_function": {
+        "max_value": {
+          "values": [
+            2048,
+            -2048,
+            2048,
+            2047.5
+          ]
+        }
+      }
+    },
+    "N3-C11-01": {
+      "allowed_functions": [
+        "ask_for_clarification"
+      ],
+      "arguments_by_function": {
+        "ask_for_clarification": {}
+      }
+    },
+    "N3-C11-02": {
+      "allowed_functions": [
+        "ask_for_clarification"
+      ],
+      "arguments_by_function": {
+        "ask_for_clarification": {}
+      }
+    },
+    "N3-C11-03": {
+      "allowed_functions": [
+        "ask_for_clarification"
+      ],
+      "arguments_by_function": {
+        "ask_for_clarification": {}
+      }
+    },
+    "N3-C11-04": {
+      "allowed_functions": [
+        "ask_for_clarification"
+      ],
+      "arguments_by_function": {
+        "ask_for_clarification": {}
+      }
+    },
+    "N3-C11-05": {
+      "allowed_functions": [
+        "ask_for_clarification"
+      ],
+      "arguments_by_function": {
+        "ask_for_clarification": {}
+      }
+    },
+    "N3-C12-01": {
+      "allowed_functions": [
+        "classify_sign"
+      ],
+      "arguments_by_function": {
+        "classify_sign": {
+          "value": 427
+        }
+      }
+    },
+    "N3-C12-02": {
+      "allowed_functions": [
+        "classify_sign"
+      ],
+      "arguments_by_function": {
+        "classify_sign": {
+          "value": -3072
+        }
+      }
+    },
+    "N3-C12-03": {
+      "allowed_functions": [
+        "classify_sign"
+      ],
+      "arguments_by_function": {
+        "classify_sign": {
+          "value": 2000003
+        }
+      }
+    },
+    "N3-C12-04": {
+      "allowed_functions": [
+        "classify_sign"
+      ],
+      "arguments_by_function": {
+        "classify_sign": {
+          "value": 0
+        }
+      }
+    },
+    "N3-C12-05": {
+      "allowed_functions": [
+        "classify_sign"
+      ],
+      "arguments_by_function": {
+        "classify_sign": {
+          "value": -9223372036854775808
+        }
+      }
+    },
+    "N3-C13-01": {
+      "allowed_functions": [
+        "pass_fail"
+      ],
+      "arguments_by_function": {
+        "pass_fail": {
+          "score": 94
+        }
+      }
+    },
+    "N3-C13-02": {
+      "allowed_functions": [
+        "pass_fail"
+      ],
+      "arguments_by_function": {
+        "pass_fail": {
+          "score": 49
+        }
+      }
+    },
+    "N3-C13-03": {
+      "allowed_functions": [
+        "pass_fail"
+      ],
+      "arguments_by_function": {
+        "pass_fail": {
+          "score": 71.125
+        }
+      }
+    },
+    "N3-C13-04": {
+      "allowed_functions": [
+        "pass_fail"
+      ],
+      "arguments_by_function": {
+        "pass_fail": {
+          "score": 69.875
+        }
+      }
+    },
+    "N3-C13-05": {
+      "allowed_functions": [
+        "pass_fail"
+      ],
+      "arguments_by_function": {
+        "pass_fail": {
+          "score": 70.000002
+        }
+      }
+    },
+    "N3-C14-01": {
+      "allowed_functions": [
+        "reverse_text"
+      ],
+      "arguments_by_function": {
+        "reverse_text": {
+          "text": "helmet"
+        }
+      }
+    },
+    "N3-C14-02": {
+      "allowed_functions": [
+        "reverse_text"
+      ],
+      "arguments_by_function": {
+        "reverse_text": {
+          "text": "현장점검"
+        }
+      }
+    },
+    "N3-C14-03": {
+      "allowed_functions": [
+        "reverse_text"
+      ],
+      "arguments_by_function": {
+        "reverse_text": {
+          "text": "R ö"
+        }
+      }
+    },
+    "N3-C14-04": {
+      "allowed_functions": [
+        "reverse_text"
+      ],
+      "arguments_by_function": {
+        "reverse_text": {
+          "text": "\r\n"
+        }
+      }
+    },
+    "N3-C14-05": {
+      "allowed_functions": [
+        "reverse_text"
+      ],
+      "arguments_by_function": {
+        "reverse_text": {
+          "text": "👩‍🏭 Y"
+        }
+      }
+    },
+    "N3-C16-01": {
+      "allowed_functions": [
+        "round_value"
+      ],
+      "arguments_by_function": {
+        "round_value": {
+          "value": 23.456,
+          "digits": 2
+        }
+      }
+    },
+    "N3-C16-02": {
+      "allowed_functions": [
+        "round_value"
+      ],
+      "arguments_by_function": {
+        "round_value": {
+          "value": -28.764,
+          "digits": 2
+        }
+      }
+    },
+    "N3-C16-03": {
+      "allowed_functions": [
+        "round_value"
+      ],
+      "arguments_by_function": {
+        "round_value": {
+          "value": 6.625,
+          "digits": 2
+        }
+      }
+    },
+    "N3-C16-04": {
+      "allowed_functions": [
+        "round_value"
+      ],
+      "arguments_by_function": {
+        "round_value": {
+          "value": -6.375,
+          "digits": 2
+        }
+      }
+    },
+    "N3-C16-05": {
+      "allowed_functions": [
+        "round_value"
+      ],
+      "arguments_by_function": {
+        "round_value": {
+          "value": 2.675,
+          "digits": 2
+        }
+      }
+    },
+    "N3-C17-01": {
+      "allowed_functions": [
+        "boolean_expression"
+      ],
+      "arguments_by_function": {
+        "boolean_expression": {
+          "a": false,
+          "b": false,
+          "c": false
+        }
+      }
+    },
+    "N3-C17-02": {
+      "allowed_functions": [
+        "boolean_expression"
+      ],
+      "arguments_by_function": {
+        "boolean_expression": {
+          "a": false,
+          "b": false,
+          "c": true
+        }
+      }
+    },
+    "N3-C17-03": {
+      "allowed_functions": [
+        "boolean_expression"
+      ],
+      "arguments_by_function": {
+        "boolean_expression": {
+          "a": true,
+          "b": true,
+          "c": true
+        }
+      }
+    },
+    "N3-C17-04": {
+      "allowed_functions": [
+        "boolean_expression"
+      ],
+      "arguments_by_function": {
+        "boolean_expression": {
+          "a": false,
+          "b": true,
+          "c": false
+        }
+      }
+    },
+    "N3-C17-05": {
+      "allowed_functions": [
+        "boolean_expression"
+      ],
+      "arguments_by_function": {
+        "boolean_expression": {
+          "a": true,
+          "b": true,
+          "c": false
+        }
+      }
+    },
+    "N3-C18-01": {
+      "allowed_functions": [
+        "is_leap_year"
+      ],
+      "arguments_by_function": {
+        "is_leap_year": {
+          "year": 2048
+        }
+      }
+    },
+    "N3-C18-02": {
+      "allowed_functions": [
+        "is_leap_year"
+      ],
+      "arguments_by_function": {
+        "is_leap_year": {
+          "year": 2049
+        }
+      }
+    },
+    "N3-C18-03": {
+      "allowed_functions": [
+        "is_leap_year"
+      ],
+      "arguments_by_function": {
+        "is_leap_year": {
+          "year": 3200
+        }
+      }
+    },
+    "N3-C18-04": {
+      "allowed_functions": [
+        "is_leap_year"
+      ],
+      "arguments_by_function": {
+        "is_leap_year": {
+          "year": 2300
+        }
+      }
+    },
+    "N3-C18-05": {
+      "allowed_functions": [
+        "is_leap_year"
+      ],
+      "arguments_by_function": {
+        "is_leap_year": {
+          "year": 2028
+        }
+      }
+    },
+    "N3-C19-01": {
+      "allowed_functions": [
+        "sorted_unique"
+      ],
+      "arguments_by_function": {
+        "sorted_unique": {
+          "values": [
+            17,
+            5,
+            17,
+            -6
+          ]
+        }
+      }
+    },
+    "N3-C19-02": {
+      "allowed_functions": [
+        "sorted_unique"
+      ],
+      "arguments_by_function": {
+        "sorted_unique": {
+          "values": [
+            -11,
+            -4,
+            -11,
+            9
+          ]
+        }
+      }
+    },
+    "N3-C19-03": {
+      "allowed_functions": [
+        "sorted_unique"
+      ],
+      "arguments_by_function": {
+        "sorted_unique": {
+          "values": [
+            2.75,
+            -3.5,
+            2.75,
+            0
+          ]
+        }
+      }
+    },
+    "N3-C19-04": {
+      "allowed_functions": [
+        "sorted_unique"
+      ],
+      "arguments_by_function": {
+        "sorted_unique": {
+          "values": []
+        }
+      }
+    },
+    "N3-C19-05": {
+      "allowed_functions": [
+        "sorted_unique"
+      ],
+      "arguments_by_function": {
+        "sorted_unique": {
+          "values": [
+            5,
+            5,
+            5,
+            5
+          ]
+        }
+      }
+    }
+  }
+}

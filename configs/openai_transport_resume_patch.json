@@ -1,0 +1,10 @@
+{
+  "patch_id": "openai-rejection-handling-2026-11-21",
+  "from_code_revision": "aba5fbfe435115cb02cecaef8cba21127854cd7e7ef9a2a3b005663cf6098e5d",
+  "to_code_revision": "9baaadab7aa802c430ba00424d459f3f18b2d24ef9766df371045fb0571d6d2b",
+  "changed_paths": [
+    "src/improvement.py",
+    "src/openai_backend.py"
+  ],
+  "reason": "Record provider prompt rejections per case, do not resubmit blocked case inputs, continue other cases. Request bodies, prompts, model settings, output parsing and scoring remain unchanged. Preserve original code hashes in the study audit trail."
+}

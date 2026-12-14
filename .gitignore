@@ -1,0 +1,43 @@
+# Local credentials and editor/runtime files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.aws/
+.codex/
+.agents/
+.vscode/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+# Download models on the target server instead
+models/
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.part
+*.download.lock
+# Generated artifacts; keep Python source even under these folders
+**/output/**
+!**/output/**/
+!**/output/**/*.py
+**/results/**
+!**/results/**/
+!**/results/**/*.py
+**/tmp/**
+!**/tmp/**/
+!**/tmp/**/*.py
+dist/
+*.log
+
+*.zip
+
+# Server-local model directory
+model/

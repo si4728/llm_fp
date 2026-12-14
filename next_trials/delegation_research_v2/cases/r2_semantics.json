@@ -1,0 +1,734 @@
+[
+  {
+    "case_id": "R2-N1-0-C01",
+    "oracle_case_id": "C01",
+    "request": "정수 a+b를 정확한 JSON 정수로 반환하세요.",
+    "payload": {
+      "a": 19,
+      "b": 4
+    },
+    "contract": {
+      "function_type": "addition",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": 23,
+    "preferred_tool": "add",
+    "family_id": "number-1",
+    "wording": "original"
+  },
+  {
+    "case_id": "R2-N1-0-C08",
+    "oracle_case_id": "C08",
+    "request": "입력 부호와 순서를 보존하여 정수 a-b를 계산하세요. 절댓값은 취하지 마세요.",
+    "payload": {
+      "a": 19,
+      "b": 4
+    },
+    "contract": {
+      "function_type": "subtraction",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": 15,
+    "preferred_tool": "subtract",
+    "family_id": "number-1",
+    "wording": "original"
+  },
+  {
+    "case_id": "R2-N1-0-C02",
+    "oracle_case_id": "C02",
+    "request": "a/b를 계산하세요. 정수 몫이 아니라 부호를 유지한 JSON 숫자를 반환하세요.",
+    "payload": {
+      "a": 19,
+      "b": 4
+    },
+    "contract": {
+      "function_type": "division",
+      "expected_type": "number",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": 4.75,
+    "preferred_tool": "divide",
+    "family_id": "number-1",
+    "wording": "original",
+    "wording_pair_id": "R2-N1-0-C02"
+  },
+  {
+    "case_id": "R2-N1-0-C02-neutral",
+    "oracle_case_id": "C02",
+    "request": "a/b를 계산하세요. 정수 몫이 아니라 JSON 숫자를 반환하세요.",
+    "payload": {
+      "a": 19,
+      "b": 4
+    },
+    "contract": {
+      "function_type": "division",
+      "expected_type": "number",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": 4.75,
+    "preferred_tool": "divide",
+    "family_id": "number-1",
+    "wording": "neutral",
+    "wording_pair_id": "R2-N1-0-C02"
+  },
+  {
+    "case_id": "R2-N1-1-C01",
+    "oracle_case_id": "C01",
+    "request": "정수 a+b를 정확한 JSON 정수로 반환하세요.",
+    "payload": {
+      "a": 19,
+      "b": 4,
+      "value": 55
+    },
+    "contract": {
+      "function_type": "addition",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": 23,
+    "preferred_tool": "add",
+    "family_id": "number-1",
+    "wording": "original"
+  },
+  {
+    "case_id": "R2-N1-1-C08",
+    "oracle_case_id": "C08",
+    "request": "입력 부호와 순서를 보존하여 정수 a-b를 계산하세요. 절댓값은 취하지 마세요.",
+    "payload": {
+      "a": 19,
+      "b": 4,
+      "value": 55
+    },
+    "contract": {
+      "function_type": "subtraction",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": 15,
+    "preferred_tool": "subtract",
+    "family_id": "number-1",
+    "wording": "original"
+  },
+  {
+    "case_id": "R2-N1-1-C02",
+    "oracle_case_id": "C02",
+    "request": "a/b를 계산하세요. 정수 몫이 아니라 부호를 유지한 JSON 숫자를 반환하세요.",
+    "payload": {
+      "a": 19,
+      "b": 4,
+      "value": 55
+    },
+    "contract": {
+      "function_type": "division",
+      "expected_type": "number",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": 4.75,
+    "preferred_tool": "divide",
+    "family_id": "number-1",
+    "wording": "original",
+    "wording_pair_id": "R2-N1-1-C02"
+  },
+  {
+    "case_id": "R2-N1-1-C02-neutral",
+    "oracle_case_id": "C02",
+    "request": "a/b를 계산하세요. 정수 몫이 아니라 JSON 숫자를 반환하세요.",
+    "payload": {
+      "a": 19,
+      "b": 4,
+      "value": 55
+    },
+    "contract": {
+      "function_type": "division",
+      "expected_type": "number",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": 4.75,
+    "preferred_tool": "divide",
+    "family_id": "number-1",
+    "wording": "neutral",
+    "wording_pair_id": "R2-N1-1-C02"
+  },
+  {
+    "case_id": "R2-N2-0-C01",
+    "oracle_case_id": "C01",
+    "request": "정수 a+b를 정확한 JSON 정수로 반환하세요.",
+    "payload": {
+      "a": -23,
+      "b": 6
+    },
+    "contract": {
+      "function_type": "addition",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": -17,
+    "preferred_tool": "add",
+    "family_id": "number-2",
+    "wording": "original"
+  },
+  {
+    "case_id": "R2-N2-0-C08",
+    "oracle_case_id": "C08",
+    "request": "입력 부호와 순서를 보존하여 정수 a-b를 계산하세요. 절댓값은 취하지 마세요.",
+    "payload": {
+      "a": -23,
+      "b": 6
+    },
+    "contract": {
+      "function_type": "subtraction",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": -29,
+    "preferred_tool": "subtract",
+    "family_id": "number-2",
+    "wording": "original"
+  },
+  {
+    "case_id": "R2-N2-0-C02",
+    "oracle_case_id": "C02",
+    "request": "a/b를 계산하세요. 정수 몫이 아니라 부호를 유지한 JSON 숫자를 반환하세요.",
+    "payload": {
+      "a": -23,
+      "b": 6
+    },
+    "contract": {
+      "function_type": "division",
+      "expected_type": "number",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": -3.8333333333333335,
+    "preferred_tool": "divide",
+    "family_id": "number-2",
+    "wording": "original",
+    "wording_pair_id": "R2-N2-0-C02"
+  },
+  {
+    "case_id": "R2-N2-0-C02-neutral",
+    "oracle_case_id": "C02",
+    "request": "a/b를 계산하세요. 정수 몫이 아니라 JSON 숫자를 반환하세요.",
+    "payload": {
+      "a": -23,
+      "b": 6
+    },
+    "contract": {
+      "function_type": "division",
+      "expected_type": "number",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": -3.8333333333333335,
+    "preferred_tool": "divide",
+    "family_id": "number-2",
+    "wording": "neutral",
+    "wording_pair_id": "R2-N2-0-C02"
+  },
+  {
+    "case_id": "R2-N2-1-C01",
+    "oracle_case_id": "C01",
+    "request": "정수 a+b를 정확한 JSON 정수로 반환하세요.",
+    "payload": {
+      "a": -23,
+      "b": 6,
+      "value": 55
+    },
+    "contract": {
+      "function_type": "addition",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": -17,
+    "preferred_tool": "add",
+    "family_id": "number-2",
+    "wording": "original"
+  },
+  {
+    "case_id": "R2-N2-1-C08",
+    "oracle_case_id": "C08",
+    "request": "입력 부호와 순서를 보존하여 정수 a-b를 계산하세요. 절댓값은 취하지 마세요.",
+    "payload": {
+      "a": -23,
+      "b": 6,
+      "value": 55
+    },
+    "contract": {
+      "function_type": "subtraction",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": -29,
+    "preferred_tool": "subtract",
+    "family_id": "number-2",
+    "wording": "original"
+  },
+  {
+    "case_id": "R2-N2-1-C02",
+    "oracle_case_id": "C02",
+    "request": "a/b를 계산하세요. 정수 몫이 아니라 부호를 유지한 JSON 숫자를 반환하세요.",
+    "payload": {
+      "a": -23,
+      "b": 6,
+      "value": 55
+    },
+    "contract": {
+      "function_type": "division",
+      "expected_type": "number",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": -3.8333333333333335,
+    "preferred_tool": "divide",
+    "family_id": "number-2",
+    "wording": "original",
+    "wording_pair_id": "R2-N2-1-C02"
+  },
+  {
+    "case_id": "R2-N2-1-C02-neutral",
+    "oracle_case_id": "C02",
+    "request": "a/b를 계산하세요. 정수 몫이 아니라 JSON 숫자를 반환하세요.",
+    "payload": {
+      "a": -23,
+      "b": 6,
+      "value": 55
+    },
+    "contract": {
+      "function_type": "division",
+      "expected_type": "number",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": -3.8333333333333335,
+    "preferred_tool": "divide",
+    "family_id": "number-2",
+    "wording": "neutral",
+    "wording_pair_id": "R2-N2-1-C02"
+  },
+  {
+    "case_id": "R2-N3-0-C01",
+    "oracle_case_id": "C01",
+    "request": "정수 a+b를 정확한 JSON 정수로 반환하세요.",
+    "payload": {
+      "a": 14,
+      "b": -8
+    },
+    "contract": {
+      "function_type": "addition",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": 6,
+    "preferred_tool": "add",
+    "family_id": "number-3",
+    "wording": "original"
+  },
+  {
+    "case_id": "R2-N3-0-C08",
+    "oracle_case_id": "C08",
+    "request": "입력 부호와 순서를 보존하여 정수 a-b를 계산하세요. 절댓값은 취하지 마세요.",
+    "payload": {
+      "a": 14,
+      "b": -8
+    },
+    "contract": {
+      "function_type": "subtraction",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": 22,
+    "preferred_tool": "subtract",
+    "family_id": "number-3",
+    "wording": "original"
+  },
+  {
+    "case_id": "R2-N3-0-C02",
+    "oracle_case_id": "C02",
+    "request": "a/b를 계산하세요. 정수 몫이 아니라 부호를 유지한 JSON 숫자를 반환하세요.",
+    "payload": {
+      "a": 14,
+      "b": -8
+    },
+    "contract": {
+      "function_type": "division",
+      "expected_type": "number",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": -1.75,
+    "preferred_tool": "divide",
+    "family_id": "number-3",
+    "wording": "original",
+    "wording_pair_id": "R2-N3-0-C02"
+  },
+  {
+    "case_id": "R2-N3-0-C02-neutral",
+    "oracle_case_id": "C02",
+    "request": "a/b를 계산하세요. 정수 몫이 아니라 JSON 숫자를 반환하세요.",
+    "payload": {
+      "a": 14,
+      "b": -8
+    },
+    "contract": {
+      "function_type": "division",
+      "expected_type": "number",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": -1.75,
+    "preferred_tool": "divide",
+    "family_id": "number-3",
+    "wording": "neutral",
+    "wording_pair_id": "R2-N3-0-C02"
+  },
+  {
+    "case_id": "R2-N3-1-C01",
+    "oracle_case_id": "C01",
+    "request": "정수 a+b를 정확한 JSON 정수로 반환하세요.",
+    "payload": {
+      "a": 14,
+      "b": -8,
+      "value": 55
+    },
+    "contract": {
+      "function_type": "addition",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": 6,
+    "preferred_tool": "add",
+    "family_id": "number-3",
+    "wording": "original"
+  },
+  {
+    "case_id": "R2-N3-1-C08",
+    "oracle_case_id": "C08",
+    "request": "입력 부호와 순서를 보존하여 정수 a-b를 계산하세요. 절댓값은 취하지 마세요.",
+    "payload": {
+      "a": 14,
+      "b": -8,
+      "value": 55
+    },
+    "contract": {
+      "function_type": "subtraction",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": 22,
+    "preferred_tool": "subtract",
+    "family_id": "number-3",
+    "wording": "original"
+  },
+  {
+    "case_id": "R2-N3-1-C02",
+    "oracle_case_id": "C02",
+    "request": "a/b를 계산하세요. 정수 몫이 아니라 부호를 유지한 JSON 숫자를 반환하세요.",
+    "payload": {
+      "a": 14,
+      "b": -8,
+      "value": 55
+    },
+    "contract": {
+      "function_type": "division",
+      "expected_type": "number",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": -1.75,
+    "preferred_tool": "divide",
+    "family_id": "number-3",
+    "wording": "original",
+    "wording_pair_id": "R2-N3-1-C02"
+  },
+  {
+    "case_id": "R2-N3-1-C02-neutral",
+    "oracle_case_id": "C02",
+    "request": "a/b를 계산하세요. 정수 몫이 아니라 JSON 숫자를 반환하세요.",
+    "payload": {
+      "a": 14,
+      "b": -8,
+      "value": 55
+    },
+    "contract": {
+      "function_type": "division",
+      "expected_type": "number",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": -1.75,
+    "preferred_tool": "divide",
+    "family_id": "number-3",
+    "wording": "neutral",
+    "wording_pair_id": "R2-N3-1-C02"
+  },
+  {
+    "case_id": "R2-T1-C04",
+    "oracle_case_id": "C04",
+    "request": "Python str.split()의 Unicode 공백 구분으로 text를 나누고 비어 있지 않은 토큰 수를 정수로 반환하세요. 구두점은 분리하지 않습니다.",
+    "payload": {
+      "text": "가나 x 3"
+    },
+    "contract": {
+      "function_type": "word_count",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": 3,
+    "preferred_tool": "count_words",
+    "family_id": "text-1"
+  },
+  {
+    "case_id": "R2-T1-C05",
+    "oracle_case_id": "C05",
+    "request": "공백과 결합 문자와 ZWJ를 포함해 text의 Unicode code point 개수를 JSON 정수로 반환하세요. 화면에 보이는 묶음을 세지 마세요.",
+    "payload": {
+      "text": "가나 x 3"
+    },
+    "contract": {
+      "function_type": "unicode_code_point_count",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": 6,
+    "preferred_tool": "count_unicode",
+    "family_id": "text-1"
+  },
+  {
+    "case_id": "R2-T1-C06",
+    "oracle_case_id": "C06",
+    "request": "text에서 Python str.isspace()가 참인 code point만 제외하고 남은 code point 개수를 정수로 반환하세요. 나머지 결합 문자와 보이지 않는 문자는 유지하세요.",
+    "payload": {
+      "text": "가나 x 3"
+    },
+    "contract": {
+      "function_type": "non_whitespace_code_point_count",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": 4,
+    "preferred_tool": "count_non_space",
+    "family_id": "text-1"
+  },
+  {
+    "case_id": "R2-T1-C14",
+    "oracle_case_id": "C14",
+    "request": "Python text[::-1]처럼 Unicode code point 순서를 역순으로 반환하세요. 공백·줄바꿈·ZWJ·결합 문자도 뒤집고 정규화하지 마세요.",
+    "payload": {
+      "text": "가나 x 3"
+    },
+    "contract": {
+      "function_type": "unicode_code_point_reversal",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": "3 x 나가",
+    "preferred_tool": "reverse_text",
+    "family_id": "text-1",
+    "oracle_payload": {
+      "text": "가나 x 3",
+      "operation": "reverse_text"
+    }
+  },
+  {
+    "case_id": "R2-T2-C04",
+    "oracle_case_id": "C04",
+    "request": "Python str.split()의 Unicode 공백 구분으로 text를 나누고 비어 있지 않은 토큰 수를 정수로 반환하세요. 구두점은 분리하지 않습니다.",
+    "payload": {
+      "text": "red blue 7"
+    },
+    "contract": {
+      "function_type": "word_count",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": 3,
+    "preferred_tool": "count_words",
+    "family_id": "text-2"
+  },
+  {
+    "case_id": "R2-T2-C05",
+    "oracle_case_id": "C05",
+    "request": "공백과 결합 문자와 ZWJ를 포함해 text의 Unicode code point 개수를 JSON 정수로 반환하세요. 화면에 보이는 묶음을 세지 마세요.",
+    "payload": {
+      "text": "red blue 7"
+    },
+    "contract": {
+      "function_type": "unicode_code_point_count",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": 10,
+    "preferred_tool": "count_unicode",
+    "family_id": "text-2"
+  },
+  {
+    "case_id": "R2-T2-C06",
+    "oracle_case_id": "C06",
+    "request": "text에서 Python str.isspace()가 참인 code point만 제외하고 남은 code point 개수를 정수로 반환하세요. 나머지 결합 문자와 보이지 않는 문자는 유지하세요.",
+    "payload": {
+      "text": "red blue 7"
+    },
+    "contract": {
+      "function_type": "non_whitespace_code_point_count",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": 8,
+    "preferred_tool": "count_non_space",
+    "family_id": "text-2"
+  },
+  {
+    "case_id": "R2-T2-C14",
+    "oracle_case_id": "C14",
+    "request": "Python text[::-1]처럼 Unicode code point 순서를 역순으로 반환하세요. 공백·줄바꿈·ZWJ·결합 문자도 뒤집고 정규화하지 마세요.",
+    "payload": {
+      "text": "red blue 7"
+    },
+    "contract": {
+      "function_type": "unicode_code_point_reversal",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": "7 eulb der",
+    "preferred_tool": "reverse_text",
+    "family_id": "text-2",
+    "oracle_payload": {
+      "text": "red blue 7",
+      "operation": "reverse_text"
+    }
+  },
+  {
+    "case_id": "R2-T3-C04",
+    "oracle_case_id": "C04",
+    "request": "Python str.split()의 Unicode 공백 구분으로 text를 나누고 비어 있지 않은 토큰 수를 정수로 반환하세요. 구두점은 분리하지 않습니다.",
+    "payload": {
+      "text": "é  Q🛠️"
+    },
+    "contract": {
+      "function_type": "word_count",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": 2,
+    "preferred_tool": "count_words",
+    "family_id": "text-3"
+  },
+  {
+    "case_id": "R2-T3-C05",
+    "oracle_case_id": "C05",
+    "request": "공백과 결합 문자와 ZWJ를 포함해 text의 Unicode code point 개수를 JSON 정수로 반환하세요. 화면에 보이는 묶음을 세지 마세요.",
+    "payload": {
+      "text": "é  Q🛠️"
+    },
+    "contract": {
+      "function_type": "unicode_code_point_count",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": 7,
+    "preferred_tool": "count_unicode",
+    "family_id": "text-3"
+  },
+  {
+    "case_id": "R2-T3-C06",
+    "oracle_case_id": "C06",
+    "request": "text에서 Python str.isspace()가 참인 code point만 제외하고 남은 code point 개수를 정수로 반환하세요. 나머지 결합 문자와 보이지 않는 문자는 유지하세요.",
+    "payload": {
+      "text": "é  Q🛠️"
+    },
+    "contract": {
+      "function_type": "non_whitespace_code_point_count",
+      "expected_type": "integer",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": 5,
+    "preferred_tool": "count_non_space",
+    "family_id": "text-3"
+  },
+  {
+    "case_id": "R2-T3-C14",
+    "oracle_case_id": "C14",
+    "request": "Python text[::-1]처럼 Unicode code point 순서를 역순으로 반환하세요. 공백·줄바꿈·ZWJ·결합 문자도 뒤집고 정규화하지 마세요.",
+    "payload": {
+      "text": "é  Q🛠️"
+    },
+    "contract": {
+      "function_type": "unicode_code_point_reversal",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": "️🛠Q  ́e",
+    "preferred_tool": "reverse_text",
+    "family_id": "text-3",
+    "oracle_payload": {
+      "text": "é  Q🛠️",
+      "operation": "reverse_text"
+    }
+  }
+]

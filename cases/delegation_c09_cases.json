@@ -1,0 +1,12 @@
+[
+  {"case_id":"C09D01","request":"Select and invoke the function that computes (a + b) * c. Bind a, b, and c exactly from the payload; add a and b before multiplying by c.","payload":{"a":2,"b":3,"c":4}},
+  {"case_id":"C09D02","request":"Delegate this request to the matching function: add_then_multiply(a, b, c) returns (a+b)*c. Use the payload fields as its arguments.","payload":{"a":1,"b":5,"c":2}},
+  {"case_id":"C09D03","request":"Choose the function whose contract is result = (a+b)*c, then execute it with the supplied structured arguments.","payload":{"a":-2,"b":7,"c":3}},
+  {"case_id":"C09D04","request":"Use a function call to add payload.a and payload.b first, then multiply that sum by payload.c. Return the numeric result.","payload":{"a":10,"b":0,"c":5}},
+  {"case_id":"C09D05","request":"Route to the registered operation for parenthesized addition followed by multiplication: (a+b)*c. Arguments must come from payload.","payload":{"a":3,"b":4,"c":-2}},
+  {"case_id":"C09D06","request":"함수 위임으로 처리하세요. payload의 a와 b를 먼저 더한 뒤 그 합에 c를 곱하는 함수, 즉 (a+b)*c를 선택하여 실행하세요.","payload":{"a":6,"b":2,"c":3}},
+  {"case_id":"C09D07","request":"Do not invent argument values. Invoke the available function implementing (a+b)*c with a, b, c copied from the payload.","payload":{"a":-5,"b":-1,"c":4}},
+  {"case_id":"C09D08","request":"Function signature: add_then_multiply(a, b, c). Semantics: return (a+b)*c. Delegate using the provided payload.","payload":{"a":8,"b":2,"c":0}},
+  {"case_id":"C09D09","request":"Find the exact registered function for '(first plus second) times third' and bind first=a, second=b, third=c from payload.","payload":{"a":11,"b":9,"c":2}},
+  {"case_id":"C09D10","request":"Perform this through function delegation: parentheses are part of the contract, so compute the sum of a and b before multiplication by c.","payload":{"a":100,"b":-25,"c":2}}
+]

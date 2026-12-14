@@ -1,0 +1,7 @@
+{
+  "reviewed": false,
+  "reviewed_by": null,
+  "dataset_sha256": "e3a8a2e522c25678953f3897737c5891222beb10d0ffa626e18f78d32d0da8fa",
+  "rules": {},
+  "instructions": "A human reviewer must define case-specific allowed_functions, arguments_by_function, optional allowed_routes and required_instruction_terms. No automatic Oracle-derived gold labels."
+}

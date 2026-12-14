@@ -1,0 +1,39 @@
+{
+  "study_id": "router-input-contracts-development-smoke-v1",
+  "output_root": "results/improvement",
+  "protocol_version": "router-input-contracts-v1",
+  "case_file": "cases/delegation_evaluation_v1.json",
+  "case_sha256": "e3a8a2e522c25678953f3897737c5891222beb10d0ffa626e18f78d32d0da8fa",
+  "dataset_status": "development_exposed",
+  "reviewed_by": null,
+  "review_authority": "development_regression",
+  "cases_per_function": 5,
+  "repeats": 5,
+  "versions": [
+    {
+      "id": "catalog-baseline",
+      "semantic_max_attempts": 1,
+      "router_catalog_policy": "legacy"
+    },
+    {
+      "id": "catalog-contracts-v1",
+      "semantic_max_attempts": 1,
+      "router_catalog_policy": "input-contracts-v1"
+    }
+  ],
+  "condition_configs": [
+    "config/router_group_d.json"
+  ],
+  "comparison_description": "D-only development comparison of the input-contract/filter/primary-operation prompt package; same one-attempt budget and same inputs; no Oracle information in prompts.",
+  "paired_population": "same_attempted_units",
+  "comparison_versions": [
+    "catalog-baseline",
+    "catalog-contracts-v1"
+  ],
+  "parent_root": "../..",
+  "parent_study_config": "configs/paper_self_review_openai_frozen.yaml",
+  "parent_expected_results": 5400,
+  "job_order": "paired-balanced-v1",
+  "shuffle_seed": 42,
+  "environment_file": "results/preparation/parent_environment.json"
+}

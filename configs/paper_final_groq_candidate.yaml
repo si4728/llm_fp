@@ -1,0 +1,38 @@
+{
+  "study_id": "paper-final-groq-v3-structured-v1",
+  "protocol_version": "paper-final-groq-v1",
+  "external_provider": "groq",
+  "output_root": "results/improvement",
+  "data_use": "heldout_candidate",
+  "case_file": "cases/delegation_evaluation_v3.json",
+  "case_sha256": "6acf346dc3f3a1fe4de9d2a2c4a0ec6bcc959bd99e670719bc11354817fea6d4",
+  "case_manifest": "cases/delegation_evaluation_v3.manifest.json",
+  "answer_file": "cases/delegation_evaluation_v3.answers.json",
+  "review_csv": "cases/delegation_evaluation_v3.review.csv",
+  "delegation_spec": "configs/delegation_spec_v3.json",
+  "dataset_status": "candidate_pending_human_review",
+  "reviewed_by": null,
+  "cases_per_function": 5,
+  "repeats": 5,
+  "versions": [
+    {
+      "id": "baseline-no-repair",
+      "semantic_max_attempts": 1
+    },
+    {
+      "id": "format-repair-v1",
+      "semantic_max_attempts": 2
+    }
+  ],
+  "condition_configs": [
+    "config/paper_final_groq_group_a.json",
+    "config/paper_final_groq_group_b.json",
+    "config/paper_final_groq_group_c.json",
+    "config/paper_final_groq_group_d.json"
+  ],
+  "job_order": "paired-balanced-v1",
+  "shuffle_seed": 42,
+  "freeze_file": "cases/delegation_evaluation_v3.freeze.json",
+  "environment_file": "results/paper_preparation/groq-preflight-v3.json",
+  "rejection_decisions_csv": "results/paper_preparation/2026-11-22/prior_rejection_decisions.csv"
+}

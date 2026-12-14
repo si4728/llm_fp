@@ -1,0 +1,35 @@
+{
+  "review_authority": "ai_self_review",
+  "human_reviewed": false,
+  "history": [
+    {
+      "path": "/home/onbranding/access/access/llm/llm_function_delegation_improved/cases/delegation_evaluation_v1.json",
+      "sha256": "e3a8a2e522c25678953f3897737c5891222beb10d0ffa626e18f78d32d0da8fa"
+    },
+    {
+      "path": "/home/onbranding/access/access/llm/llm_function_delegation_improved/cases/delegation_evaluation_v1.manifest.json",
+      "sha256": "62cf297fbdc33585b4aace160d224fa55d11999913e3f40b62c228bd148ac231"
+    },
+    {
+      "path": "/home/onbranding/access/access/llm/llm_function_delegation_improved/cases/delegation_evaluation_v2.json",
+      "sha256": "b5627a33fbf6cde582dae03f65580e6c4440ecceea81ef4db909d915e8c1357b"
+    },
+    {
+      "path": "/home/onbranding/access/access/llm/llm_function_delegation_improved/cases/delegation_evaluation_v2.manifest.json",
+      "sha256": "a67e6ab2b2145ed3f4c10089b99b46c8a27737677b1bf5aeac5ba7aded6cbf9a"
+    },
+    {
+      "path": "/home/onbranding/access/access/llm/llm_function_delegation_improved/cases/delegation_evaluation_v3.json",
+      "sha256": "6acf346dc3f3a1fe4de9d2a2c4a0ec6bcc959bd99e670719bc11354817fea6d4"
+    },
+    {
+      "path": "/home/onbranding/access/access/llm/llm_function_delegation_improved/cases/delegation_evaluation_v3.manifest.json",
+      "sha256": "4e268986bdb40b6fce46156521ad9661e3ac1d9989b105f14e6f77a081534fb6"
+    }
+  ],
+  "primary_holdout_payload_reused": [],
+  "primary_holdout_cases": 34,
+  "boolean_controls_excluded": 2,
+  "independent_oracle_tool_checks": 90,
+  "novelty_scope": "Exact payload per function against project cases and R1-R3 only; not training-data independence."
+}

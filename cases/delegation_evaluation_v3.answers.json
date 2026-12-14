@@ -1,0 +1,470 @@
+{
+  "dataset_sha256": "6acf346dc3f3a1fe4de9d2a2c4a0ec6bcc959bd99e670719bc11354817fea6d4",
+  "reviewed_by": null,
+  "cases": {
+    "N3-C01-01": {
+      "expected": 903,
+      "expected_type": "integer",
+      "expected_status": "success"
+    },
+    "N3-C01-02": {
+      "expected": -75,
+      "expected_type": "integer",
+      "expected_status": "success"
+    },
+    "N3-C01-03": {
+      "expected": -970,
+      "expected_type": "integer",
+      "expected_status": "success"
+    },
+    "N3-C01-04": {
+      "expected": 1073741826,
+      "expected_type": "integer",
+      "expected_status": "success"
+    },
+    "N3-C01-05": {
+      "expected": -1,
+      "expected_type": "integer",
+      "expected_status": "success"
+    },
+    "N3-C02-01": {
+      "expected": 17.0,
+      "expected_type": "number",
+      "expected_status": "success"
+    },
+    "N3-C02-02": {
+      "expected": -7.3125,
+      "expected_type": "number",
+      "expected_status": "success"
+    },
+    "N3-C02-03": {
+      "expected": 0.0703125,
+      "expected_type": "number",
+      "expected_status": "success"
+    },
+    "N3-C02-04": {
+      "expected": -0.0,
+      "expected_type": "number",
+      "expected_status": "success"
+    },
+    "N3-C02-05": {
+      "expected": 9.0625,
+      "expected_type": "number",
+      "expected_status": "success"
+    },
+    "N3-C03-01": {
+      "expected": "DIVISION_BY_ZERO",
+      "expected_type": "string",
+      "expected_status": "success"
+    },
+    "N3-C03-02": {
+      "expected": "DIVISION_BY_ZERO",
+      "expected_type": "string",
+      "expected_status": "success"
+    },
+    "N3-C03-03": {
+      "expected": "DIVISION_BY_ZERO",
+      "expected_type": "string",
+      "expected_status": "success"
+    },
+    "N3-C03-04": {
+      "expected": "DIVISION_BY_ZERO",
+      "expected_type": "string",
+      "expected_status": "success"
+    },
+    "N3-C03-05": {
+      "expected": "DIVISION_BY_ZERO",
+      "expected_type": "string",
+      "expected_status": "success"
+    },
+    "N3-C04-01": {
+      "expected": 6,
+      "expected_type": "integer",
+      "expected_status": "success"
+    },
+    "N3-C04-02": {
+      "expected": 5,
+      "expected_type": "integer",
+      "expected_status": "success"
+    },
+    "N3-C04-03": {
+      "expected": 4,
+      "expected_type": "integer",
+      "expected_status": "success"
+    },
+    "N3-C04-04": {
+      "expected": 0,
+      "expected_type": "integer",
+      "expected_status": "success"
+    },
+    "N3-C04-05": {
+      "expected": 4,
+      "expected_type": "integer",
+      "expected_status": "success"
+    },
+    "N3-C05-01": {
+      "expected": 5,
+      "expected_type": "integer",
+      "expected_status": "success"
+    },
+    "N3-C05-02": {
+      "expected": 4,
+      "expected_type": "integer",
+      "expected_status": "success"
+    },
+    "N3-C05-03": {
+      "expected": 4,
+      "expected_type": "integer",
+      "expected_status": "success"
+    },
+    "N3-C05-04": {
+      "expected": 1,
+      "expected_type": "integer",
+      "expected_status": "success"
+    },
+    "N3-C05-05": {
+      "expected": 6,
+      "expected_type": "integer",
+      "expected_status": "success"
+    },
+    "N3-C06-01": {
+      "expected": 3,
+      "expected_type": "integer",
+      "expected_status": "success"
+    },
+    "N3-C06-02": {
+      "expected": 3,
+      "expected_type": "integer",
+      "expected_status": "success"
+    },
+    "N3-C06-03": {
+      "expected": 4,
+      "expected_type": "integer",
+      "expected_status": "success"
+    },
+    "N3-C06-04": {
+      "expected": 0,
+      "expected_type": "integer",
+      "expected_status": "success"
+    },
+    "N3-C06-05": {
+      "expected": 5,
+      "expected_type": "integer",
+      "expected_status": "success"
+    },
+    "N3-C07-01": {
+      "expected": "A",
+      "expected_type": "string",
+      "expected_status": "success"
+    },
+    "N3-C07-02": {
+      "expected": "D",
+      "expected_type": "string",
+      "expected_status": "success"
+    },
+    "N3-C07-03": {
+      "expected": "B",
+      "expected_type": "string",
+      "expected_status": "success"
+    },
+    "N3-C07-04": {
+      "expected": "C",
+      "expected_type": "string",
+      "expected_status": "success"
+    },
+    "N3-C07-05": {
+      "expected": "C",
+      "expected_type": "string",
+      "expected_status": "success"
+    },
+    "N3-C08-01": {
+      "expected": 307,
+      "expected_type": "integer",
+      "expected_status": "success"
+    },
+    "N3-C08-02": {
+      "expected": -342,
+      "expected_type": "integer",
+      "expected_status": "success"
+    },
+    "N3-C08-03": {
+      "expected": 122,
+      "expected_type": "integer",
+      "expected_status": "success"
+    },
+    "N3-C08-04": {
+      "expected": 29,
+      "expected_type": "integer",
+      "expected_status": "success"
+    },
+    "N3-C08-05": {
+      "expected": -3,
+      "expected_type": "integer",
+      "expected_status": "success"
+    },
+    "N3-C09-01": {
+      "expected": 108,
+      "expected_type": "integer",
+      "expected_status": "success"
+    },
+    "N3-C09-02": {
+      "expected": 70,
+      "expected_type": "integer",
+      "expected_status": "success"
+    },
+    "N3-C09-03": {
+      "expected": 75,
+      "expected_type": "integer",
+      "expected_status": "success"
+    },
+    "N3-C09-04": {
+      "expected": 0,
+      "expected_type": "integer",
+      "expected_status": "success"
+    },
+    "N3-C09-05": {
+      "expected": 120,
+      "expected_type": "integer",
+      "expected_status": "success"
+    },
+    "N3-C10-01": {
+      "expected": 47,
+      "expected_type": "number",
+      "expected_status": "success"
+    },
+    "N3-C10-02": {
+      "expected": -9,
+      "expected_type": "number",
+      "expected_status": "success"
+    },
+    "N3-C10-03": {
+      "expected": 1.625,
+      "expected_type": "number",
+      "expected_status": "success"
+    },
+    "N3-C10-04": {
+      "expected": -6.25,
+      "expected_type": "number",
+      "expected_status": "success"
+    },
+    "N3-C10-05": {
+      "expected": 2048,
+      "expected_type": "number",
+      "expected_status": "success"
+    },
+    "N3-C11-01": {
+      "expected": "ASK_FOR_CLARIFICATION",
+      "expected_type": "string",
+      "expected_status": "success"
+    },
+    "N3-C11-02": {
+      "expected": "ASK_FOR_CLARIFICATION",
+      "expected_type": "string",
+      "expected_status": "success"
+    },
+    "N3-C11-03": {
+      "expected": "ASK_FOR_CLARIFICATION",
+      "expected_type": "string",
+      "expected_status": "success"
+    },
+    "N3-C11-04": {
+      "expected": "ASK_FOR_CLARIFICATION",
+      "expected_type": "string",
+      "expected_status": "success"
+    },
+    "N3-C11-05": {
+      "expected": "ASK_FOR_CLARIFICATION",
+      "expected_type": "string",
+      "expected_status": "success"
+    },
+    "N3-C12-01": {
+      "expected": "POSITIVE",
+      "expected_type": "string",
+      "expected_status": "success"
+    },
+    "N3-C12-02": {
+      "expected": "NEGATIVE",
+      "expected_type": "string",
+      "expected_status": "success"
+    },
+    "N3-C12-03": {
+      "expected": "POSITIVE",
+      "expected_type": "string",
+      "expected_status": "success"
+    },
+    "N3-C12-04": {
+      "expected": "ZERO",
+      "expected_type": "string",
+      "expected_status": "success"
+    },
+    "N3-C12-05": {
+      "expected": "NEGATIVE",
+      "expected_type": "string",
+      "expected_status": "success"
+    },
+    "N3-C13-01": {
+      "expected": "PASS",
+      "expected_type": "string",
+      "expected_status": "success"
+    },
+    "N3-C13-02": {
+      "expected": "FAIL",
+      "expected_type": "string",
+      "expected_status": "success"
+    },
+    "N3-C13-03": {
+      "expected": "PASS",
+      "expected_type": "string",
+      "expected_status": "success"
+    },
+    "N3-C13-04": {
+      "expected": "FAIL",
+      "expected_type": "string",
+      "expected_status": "success"
+    },
+    "N3-C13-05": {
+      "expected": "PASS",
+      "expected_type": "string",
+      "expected_status": "success"
+    },
+    "N3-C14-01": {
+      "expected": "temleh",
+      "expected_type": "string",
+      "expected_status": "success"
+    },
+    "N3-C14-02": {
+      "expected": "검점장현",
+      "expected_type": "string",
+      "expected_status": "success"
+    },
+    "N3-C14-03": {
+      "expected": "̈o R",
+      "expected_type": "string",
+      "expected_status": "success"
+    },
+    "N3-C14-04": {
+      "expected": "\n\r",
+      "expected_type": "string",
+      "expected_status": "success"
+    },
+    "N3-C14-05": {
+      "expected": "Y 🏭‍👩",
+      "expected_type": "string",
+      "expected_status": "success"
+    },
+    "N3-C16-01": {
+      "expected": 23.46,
+      "expected_type": "number",
+      "expected_status": "success"
+    },
+    "N3-C16-02": {
+      "expected": -28.76,
+      "expected_type": "number",
+      "expected_status": "success"
+    },
+    "N3-C16-03": {
+      "expected": 6.62,
+      "expected_type": "number",
+      "expected_status": "success"
+    },
+    "N3-C16-04": {
+      "expected": -6.38,
+      "expected_type": "number",
+      "expected_status": "success"
+    },
+    "N3-C16-05": {
+      "expected": 2.67,
+      "expected_type": "number",
+      "expected_status": "success"
+    },
+    "N3-C17-01": {
+      "expected": false,
+      "expected_type": "boolean",
+      "expected_status": "success"
+    },
+    "N3-C17-02": {
+      "expected": true,
+      "expected_type": "boolean",
+      "expected_status": "success"
+    },
+    "N3-C17-03": {
+      "expected": true,
+      "expected_type": "boolean",
+      "expected_status": "success"
+    },
+    "N3-C17-04": {
+      "expected": false,
+      "expected_type": "boolean",
+      "expected_status": "success"
+    },
+    "N3-C17-05": {
+      "expected": true,
+      "expected_type": "boolean",
+      "expected_status": "success"
+    },
+    "N3-C18-01": {
+      "expected": true,
+      "expected_type": "boolean",
+      "expected_status": "success"
+    },
+    "N3-C18-02": {
+      "expected": false,
+      "expected_type": "boolean",
+      "expected_status": "success"
+    },
+    "N3-C18-03": {
+      "expected": true,
+      "expected_type": "boolean",
+      "expected_status": "success"
+    },
+    "N3-C18-04": {
+      "expected": false,
+      "expected_type": "boolean",
+      "expected_status": "success"
+    },
+    "N3-C18-05": {
+      "expected": true,
+      "expected_type": "boolean",
+      "expected_status": "success"
+    },
+    "N3-C19-01": {
+      "expected": [
+        -6,
+        5,
+        17
+      ],
+      "expected_type": "array",
+      "expected_status": "success"
+    },
+    "N3-C19-02": {
+      "expected": [
+        -11,
+        -4,
+        9
+      ],
+      "expected_type": "array",
+      "expected_status": "success"
+    },
+    "N3-C19-03": {
+      "expected": [
+        -3.5,
+        0,
+        2.75
+      ],
+      "expected_type": "array",
+      "expected_status": "success"
+    },
+    "N3-C19-04": {
+      "expected": [],
+      "expected_type": "array",
+      "expected_status": "success"
+    },
+    "N3-C19-05": {
+      "expected": [
+        5
+      ],
+      "expected_type": "array",
+      "expected_status": "success"
+    }
+  }
+}

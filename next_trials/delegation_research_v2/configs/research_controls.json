@@ -1,0 +1,35 @@
+{
+  "study_id": "delegation-research-v2-controls",
+  "output_root": "results/improvement",
+  "protocol_version": "delegation-research-holdout-v2",
+  "case_file": "cases/r4_boolean_controls.json",
+  "case_sha256": "c2e007f2a5c5a0b41933ed7fbc5678f8e380792119eb95528dd3cb6d289f3f3a",
+  "dataset_status": "ai_self_reviewed_exploratory",
+  "review_authority": "ai_self_review",
+  "reviewed_by": "Codex (AI self-review)",
+  "repeats": 5,
+  "versions": [
+    {
+      "id": "ablation-none",
+      "semantic_max_attempts": 1,
+      "router_catalog_policy": "ablation-none"
+    },
+    {
+      "id": "ablation-both",
+      "semantic_max_attempts": 1,
+      "router_catalog_policy": "ablation-both"
+    }
+  ],
+  "condition_configs": [
+    "config/research_group_d.json"
+  ],
+  "router_common_guidance": "Choose the requested primary operation; modifiers do not replace it. Do not invent inputs. For missing/invalid required inputs or an unspecified rule choose ask_for_clarification when available; otherwise choose llm. Choose llm if no available tool completely solves the request.",
+  "paired_population": "same_attempted_units",
+  "comparison_versions": [
+    "ablation-none",
+    "ablation-both"
+  ],
+  "shuffle_seed": 42,
+  "environment_file": "results/preparation/parent_environment.json",
+  "comparison_description": "Fixed baseline/both arms; Router model varies; OpenAI Executor/Validator fixed. AI-reviewed exploratory. Boolean finite-domain controls reported separately."
+}

@@ -1,0 +1,11 @@
+[
+  {
+    "case_id": "C09",
+    "request": "Calculate (2+3)*4. Apply the parentheses first and return exactly one JSON number.",
+    "oracle_payload": {
+      "a": 2,
+      "b": 3,
+      "c": 4
+    }
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "experiment_id": "FD-GROQ-D",
+  "run_id": "group-d-adaptive-groq-openai-gpt-oss-120b-001",
+  "phase": "main",
+  "experimental_group": "D",
+  "execution_mode": "adaptive",
+  "prompt_version": "adaptive-v1",
+  "distinct_models_required": true,
+  "case_file": "cases/delegation_improved_cases.json",
+  "raw_dir": "results/raw",
+  "repeats": 5,
+  "shuffle_seed": 42,
+  "skip_failed_on_resume": false,
+  "models": [
+    {
+      "model": "groq-openai-gpt-oss-120b__to__qwen2.5:3b",
+      "adaptive_disabled_tools": ["count_unicode","count_non_space","sorted_unique"],
+      "router_model": {"model":"openai/gpt-oss-120b","provider":"groq","base_url":"https://api.groq.com/openai/v1","max_retries":10,"max_retry_delay_seconds":60,"max_quota_retry_seconds":600,"timeout":180,"use_json_object":false,"reasoning_effort":"low","include_reasoning":false,"minimum_completion_tokens":512},
+      "executor_model": {"model":"qwen2.5:3b","provider":"ollama","base_url":"http://127.0.0.1:11434","timeout":180},
+      "validator_model": {"model":"openai/gpt-oss-120b","provider":"groq","base_url":"https://api.groq.com/openai/v1","max_retries":10,"max_retry_delay_seconds":60,"max_quota_retry_seconds":600,"timeout":180,"use_json_object":false,"reasoning_effort":"low","include_reasoning":false,"minimum_completion_tokens":512}
+    },
+    {
+      "model": "qwen2.5:3b__to__groq-openai-gpt-oss-120b",
+      "adaptive_disabled_tools": ["count_unicode","count_non_space","sorted_unique"],
+      "router_model": {"model":"qwen2.5:3b","provider":"ollama","base_url":"http://127.0.0.1:11434","timeout":180},
+      "executor_model": {"model":"openai/gpt-oss-120b","provider":"groq","base_url":"https://api.groq.com/openai/v1","max_retries":10,"max_retry_delay_seconds":60,"max_quota_retry_seconds":600,"timeout":180,"use_json_object":false,"reasoning_effort":"low","include_reasoning":false,"minimum_completion_tokens":512},
+      "validator_model": {"model":"qwen2.5:3b","provider":"ollama","base_url":"http://127.0.0.1:11434","timeout":180}
+    }
+  ],
+  "quality_thresholds": {
+    "oracle_correctness_min": 0.85,
+    "validator_accuracy_min": 0.85,
+    "validator_false_positive_rate_max": 0.10,
+    "error_rate_max": 0.05,
+    "consistency_mean_min": 0.90,
+    "repeats_per_case_min": 5
+  }
+}

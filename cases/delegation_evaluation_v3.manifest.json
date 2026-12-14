@@ -1,0 +1,58 @@
+{
+  "dataset_id": "delegation-evaluation-v3-candidate",
+  "status": "candidate_pending_human_review",
+  "sha256": "6acf346dc3f3a1fe4de9d2a2c4a0ec6bcc959bd99e670719bc11354817fea6d4",
+  "unique_cases": 90,
+  "functions": 18,
+  "human_reviewed": false,
+  "reviewed_by": null,
+  "created_on_kst": "2026-11-22",
+  "model_calls": 0,
+  "verification": {
+    "oracle_checks": 90,
+    "tool_checks": 90,
+    "exact_request_payload_overlap": 0,
+    "payload_reused_case_ids": [
+      "N3-C03-04",
+      "N3-C11-04",
+      "N3-C11-05",
+      "N3-C12-04",
+      "N3-C16-05",
+      "N3-C17-01",
+      "N3-C17-02",
+      "N3-C17-03",
+      "N3-C17-04",
+      "N3-C17-05",
+      "N3-C19-04"
+    ],
+    "history_files": [
+      {
+        "path": "cases/delegation_c09_cases.json",
+        "sha256": "b0c25eebdc4fab8ca5d5f74011e8c25900bc3fc0a37896af51855ed369c8c785"
+      },
+      {
+        "path": "cases/delegation_evaluation_v1.json",
+        "sha256": "e3a8a2e522c25678953f3897737c5891222beb10d0ffa626e18f78d32d0da8fa"
+      },
+      {
+        "path": "cases/delegation_evaluation_v2.json",
+        "sha256": "b5627a33fbf6cde582dae03f65580e6c4440ecceea81ef4db909d915e8c1357b"
+      },
+      {
+        "path": "cases/delegation_improved_cases.json",
+        "sha256": "ca4e6a10c2b884f588b4d8e0deaa0bc230f39e7b19a5e8db62f2b05ccb8e4035"
+      },
+      {
+        "path": "cases/test_cases.json",
+        "sha256": "feb7f9472ef103f7be61b21fa1cb8a733f3bd8f8ab19f028c7035df2cb2a3206"
+      }
+    ],
+    "scope": "Exact inputs in recorded case files only; finite domains and boundary payloads recur; no training-data or new-function novelty claim"
+  },
+  "source": "Authored literal expected fixtures; machine cross-check does not replace human review",
+  "limitations": [
+    "Same request wording per function; no paraphrase-effect claim.",
+    "C17 Boolean domain and boundary inputs can recur.",
+    "Do not use held-out candidates for development/smoke."
+  ]
+}

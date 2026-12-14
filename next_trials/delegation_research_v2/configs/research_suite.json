@@ -1,0 +1,23 @@
+{
+  "study_id": "delegation-research-v2",
+  "parent_root": "../..",
+  "parent_study_config": "configs/paper_self_review_openai_frozen.yaml",
+  "parent_expected_results": 5400,
+  "repeats": 5,
+  "seed": 42,
+  "router_common_guidance": "Choose the requested primary operation; modifiers do not replace it. Do not invent inputs. For missing/invalid required inputs or an unspecified rule choose ask_for_clarification when available; otherwise choose llm. Choose llm if no available tool completely solves the request.",
+  "policies": [
+    "ablation-none",
+    "ablation-schema",
+    "ablation-filter",
+    "ablation-both"
+  ],
+  "experiments": {
+    "r1": "cases/r1_ablation.json",
+    "r2": "cases/r2_semantics.json",
+    "r3": "cases/r3_unavailable.json"
+  },
+  "profile_file": "config/research_group_d.json",
+  "environment_file": "results/preparation/parent_environment.json",
+  "human_reviewed": false
+}

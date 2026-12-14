@@ -1,0 +1,75 @@
+{
+  "analysis_id": "final-evaluation-2026-11-18",
+  "output_root": "results/evaluation",
+  "input_globs": [
+    "results/raw/*.jsonl"
+  ],
+  "case_file": "cases/delegation_evaluation_v1.json",
+  "case_manifest": "cases/delegation_evaluation_v1.manifest.json",
+  "repeats": 5,
+  "bootstrap_iterations": 10000,
+  "seed": 42,
+  "campaigns": [
+    {
+      "name": "qwen25",
+      "configs": [
+        "config/group_a_llm_only.json",
+        "config/group_b_tool_hybrid.json"
+      ],
+      "run_id_template": "{base_run_id}-qwen2-5-3b-paper-eval-v1",
+      "model_override": {
+        "model": "qwen2.5:3b",
+        "provider": "ollama"
+      }
+    },
+    {
+      "name": "qwen8",
+      "configs": [
+        "config/qwen3_8b_group_a_llm_only.json",
+        "config/qwen3_8b_group_b_tool_hybrid.json",
+        "config/qwen3_8b_group_c_multi_llm.json",
+        "config/qwen3_8b_group_d_adaptive.json"
+      ],
+      "run_id_template": "{base_run_id}-delegation_evaluation_v1-paper-eval-v1"
+    },
+    {
+      "name": "qwen14",
+      "configs": [
+        "config/qwen3_14b_group_a_llm_only.json",
+        "config/qwen3_14b_group_b_tool_hybrid.json",
+        "config/qwen3_14b_group_c_multi_llm.json",
+        "config/qwen3_14b_group_d_adaptive.json"
+      ],
+      "run_id_template": "{base_run_id}-delegation_evaluation_v1-paper-eval-v1"
+    },
+    {
+      "name": "groq",
+      "configs": [
+        "config/groq_group_a_llm_only.json",
+        "config/groq_group_b_tool_hybrid.json",
+        "config/groq_group_c_multi_llm.json",
+        "config/groq_group_d_adaptive.json"
+      ],
+      "run_id_template": "{base_run_id}-delegation_evaluation_v1-paper-eval-v1"
+    },
+    {
+      "name": "gemini_history",
+      "configs": [
+        "config/gemini_group_a_llm_only.json",
+        "config/gemini_group_b_tool_hybrid.json",
+        "config/gemini_group_c_multi_llm.json",
+        "config/gemini_group_d_adaptive.json"
+      ],
+      "run_id_template": "{base_run_id}-delegation_evaluation_v1-paper-eval-v1"
+    }
+  ],
+  "reference_counts": {
+    "main_raw_rows": 9342,
+    "unique_latest_keys": 9328,
+    "latest_execution_errors": 17,
+    "additional_attempts": 14,
+    "groq_keys": 2700,
+    "groq_correct": 2285
+  },
+  "delegation_spec": "configs/delegation_spec.json"
+}

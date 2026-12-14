@@ -1,0 +1,27 @@
+{
+  "experiment_id": "PAPER-FINAL-GROQ-A",
+  "experimental_group": "A",
+  "execution_mode": "llm_only",
+  "prompt_version": "v5-structured-v1",
+  "models": [
+    {
+      "model": "openai/gpt-oss-120b",
+      "provider": "groq",
+      "base_url": "https://api.groq.com/openai/v1",
+      "structured_outputs": true,
+      "use_response_format": true,
+      "strict_schema": true,
+      "use_json_object": false,
+      "reasoning_effort": "low",
+      "include_reasoning": false,
+      "minimum_completion_tokens": 512,
+      "max_retries": 5,
+      "max_retry_delay_seconds": 60,
+      "max_quota_retry_seconds": 600,
+      "groq_request_delay_seconds": 4,
+      "timeout": 180,
+      "temperature": 0,
+      "top_p": 1
+    }
+  ]
+}

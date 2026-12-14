@@ -1,0 +1,30 @@
+{
+  "experiment_id": "FD-HYBRID-MAIN-2026",
+  "run_id": "hybrid-main-001",
+  "phase": "main",
+  "prompt_version": "hybrid-v3",
+  "execution_mode": "hybrid",
+  "case_file": "cases/test_cases.json",
+  "raw_dir": "results/raw",
+  "repeats": 90,
+  "shuffle_seed": 42,
+  "skip_failed_on_resume": false,
+  "pilot_evidence": "results/raw/hybrid-pilot-004.jsonl",
+  "expected_total_runs": 1800,
+  "models": [
+    {
+      "model": "llama3.2:3b",
+      "provider": "ollama",
+      "base_url": "http://127.0.0.1:11434",
+      "timeout": 180
+    }
+  ],
+  "quality_thresholds": {
+    "oracle_correctness_min": 0.85,
+    "validator_accuracy_min": 0.85,
+    "validator_false_positive_rate_max": 0.10,
+    "error_rate_max": 0.05,
+    "consistency_mean_min": 0.90,
+    "repeats_per_case_min": 5
+  }
+}

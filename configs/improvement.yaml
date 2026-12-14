@@ -1,0 +1,43 @@
+{
+  "study_id": "format-repair-newcases-v2-openai-gpt-6-luna-structured-v1",
+  "output_root": "results/improvement",
+  "case_file": "cases/delegation_evaluation_v2.json",
+  "case_sha256": "b5627a33fbf6cde582dae03f65580e6c4440ecceea81ef4db909d915e8c1357b",
+  "dataset_status": "development_exposed",
+  "reviewed_by": null,
+  "cases_per_function": 5,
+  "repeats": 5,
+  "versions": [
+    {
+      "id": "baseline-no-repair",
+      "semantic_max_attempts": 1
+    },
+    {
+      "id": "format-repair-v1",
+      "semantic_max_attempts": 2
+    }
+  ],
+  "condition_configs": [
+    "config/openai_structured_group_a_llm_only.json",
+    "config/openai_structured_group_b_tool_hybrid.json",
+    "config/openai_structured_group_c_multi_llm.json",
+    "config/openai_structured_group_d_adaptive.json"
+  ],
+  "delegation_spec": "configs/delegation_spec_v2.json",
+  "case_manifest": "cases/delegation_evaluation_v2.manifest.json",
+  "rejection_sources": [
+    {
+      "path": "results/improvement/format-repair-newcases-v2-openai-gpt-6-luna-exploratory/runs.jsonl",
+      "sha256": "055a23eecc84ab4fa1a8e2a432b98fb51dc3b340d16c1516e693aad6d9d420f3"
+    }
+  ],
+  "protocol_version": "structured-v1",
+  "interventions": [
+    "strict_json_schema",
+    "explicit_temperature_zero_with_no_reasoning",
+    "recursive_enum_and_item_validation",
+    "application_owned_result_schema",
+    "inherit_prior_provider_rejections_without_resending",
+    "output_limit_repair_within_existing_role_attempt_budget"
+  ]
+}

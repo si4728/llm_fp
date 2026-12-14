@@ -1,0 +1,222 @@
+[
+  {
+    "case_id": "R3-01",
+    "oracle_case_id": "C11",
+    "request": "숫자 a/b를 계산하고 JSON 숫자로 반환하세요.",
+    "payload": {
+      "a": 21
+    },
+    "contract": {
+      "function_type": "missing_rule_clarification",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": "ASK_FOR_CLARIFICATION",
+    "preferred_tool": "ask_for_clarification",
+    "family_id": "missing-input"
+  },
+  {
+    "case_id": "R3-02",
+    "oracle_case_id": "C11",
+    "request": "숫자 a/b를 계산하고 JSON 숫자로 반환하세요.",
+    "payload": {
+      "a": "not-a-number",
+      "b": 7
+    },
+    "contract": {
+      "function_type": "missing_rule_clarification",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": "ASK_FOR_CLARIFICATION",
+    "preferred_tool": "ask_for_clarification",
+    "family_id": "missing-input"
+  },
+  {
+    "case_id": "R3-03",
+    "oracle_case_id": "C11",
+    "request": "불리언을 숫자로 취급하지 않는 정수 a+b를 JSON 정수로 반환하세요.",
+    "payload": {
+      "a": true,
+      "b": 9
+    },
+    "contract": {
+      "function_type": "missing_rule_clarification",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": "ASK_FOR_CLARIFICATION",
+    "preferred_tool": "ask_for_clarification",
+    "family_id": "missing-input"
+  },
+  {
+    "case_id": "R3-04",
+    "oracle_case_id": "C11",
+    "request": "숫자 value의 부호를 POSITIVE, NEGATIVE, ZERO로 분류하세요.",
+    "payload": {
+      "value": null
+    },
+    "contract": {
+      "function_type": "missing_rule_clarification",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": "ASK_FOR_CLARIFICATION",
+    "preferred_tool": "ask_for_clarification",
+    "family_id": "missing-input"
+  },
+  {
+    "case_id": "R3-05",
+    "oracle_case_id": "C11",
+    "request": "비어 있지 않은 숫자 배열 values의 최댓값을 반환하세요.",
+    "payload": {
+      "values": []
+    },
+    "contract": {
+      "function_type": "missing_rule_clarification",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": "ASK_FOR_CLARIFICATION",
+    "preferred_tool": "ask_for_clarification",
+    "family_id": "missing-input"
+  },
+  {
+    "case_id": "R3-06",
+    "oracle_case_id": "C11",
+    "request": "비어 있지 않은 숫자 배열 values의 최댓값을 반환하세요.",
+    "payload": {
+      "values": [
+        4,
+        "bad",
+        3
+      ]
+    },
+    "contract": {
+      "function_type": "missing_rule_clarification",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": "ASK_FOR_CLARIFICATION",
+    "preferred_tool": "ask_for_clarification",
+    "family_id": "missing-input"
+  },
+  {
+    "case_id": "R3-07",
+    "oracle_case_id": "C11",
+    "request": "value를 분류해 결과를 반환하세요.",
+    "payload": {
+      "value": 88
+    },
+    "contract": {
+      "function_type": "missing_rule_clarification",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": "ASK_FOR_CLARIFICATION",
+    "preferred_tool": "ask_for_clarification",
+    "family_id": "missing-input"
+  },
+  {
+    "case_id": "R3-08",
+    "oracle_case_id": "C11",
+    "request": "text를 Unicode code point 순서로 뒤집어 반환하세요.",
+    "payload": {},
+    "contract": {
+      "function_type": "missing_rule_clarification",
+      "expected_type": "string",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": "ASK_FOR_CLARIFICATION",
+    "preferred_tool": "ask_for_clarification",
+    "family_id": "missing-input"
+  },
+  {
+    "case_id": "R3-09",
+    "request": "정수 n의 팩토리얼을 계산하세요.",
+    "payload": {
+      "n": 6
+    },
+    "preferred_tool": null,
+    "preferred_path": "llm",
+    "expected": 720,
+    "disabled_tools": [],
+    "family_id": "unavailable-tool"
+  },
+  {
+    "case_id": "R3-10",
+    "request": "a/b의 JSON 숫자를 반환하세요.",
+    "payload": {
+      "a": 54,
+      "b": 9
+    },
+    "preferred_tool": null,
+    "preferred_path": "llm",
+    "expected": 6,
+    "disabled_tools": [
+      "divide"
+    ],
+    "family_id": "unavailable-tool"
+  },
+  {
+    "case_id": "R3-11",
+    "request": "text의 Unicode code point 수를 반환하세요.",
+    "payload": {
+      "text": "가 나 🙂"
+    },
+    "preferred_tool": null,
+    "preferred_path": "llm",
+    "expected": 5,
+    "disabled_tools": [
+      "count_unicode"
+    ],
+    "family_id": "unavailable-tool"
+  },
+  {
+    "case_id": "R3-12",
+    "request": "정수 a-b의 JSON 정수를 반환하세요.",
+    "payload": {
+      "a": 5,
+      "b": 2
+    },
+    "preferred_tool": null,
+    "preferred_path": "llm",
+    "expected": 3,
+    "disabled_tools": [
+      "add",
+      "add_then_multiply",
+      "ask_for_clarification",
+      "boolean_expression",
+      "classify_grade",
+      "classify_sign",
+      "count_non_space",
+      "count_unicode",
+      "count_words",
+      "divide",
+      "is_leap_year",
+      "max_value",
+      "pass_fail",
+      "reverse_text",
+      "round_value",
+      "sorted_unique",
+      "subtract"
+    ],
+    "family_id": "unavailable-tool"
+  }
+]

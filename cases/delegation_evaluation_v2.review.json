@@ -1,0 +1,564 @@
+{
+  "dataset_sha256": "b5627a33fbf6cde582dae03f65580e6c4440ecceea81ef4db909d915e8c1357b",
+  "review_status": "pending_human_review",
+  "reviewed_by": null,
+  "answer_source": "Explicit authored expected fixtures in build_unseen_evaluation_cases.py; verified against Oracle and tool execution.",
+  "cases": {
+    "N2-C01-01": {
+      "expected": 385,
+      "expected_type": "integer",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C01-02": {
+      "expected": 170,
+      "expected_type": "integer",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C01-03": {
+      "expected": -27,
+      "expected_type": "integer",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C01-04": {
+      "expected": 2147483648,
+      "expected_type": "integer",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C01-05": {
+      "expected": -1,
+      "expected_type": "integer",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C02-01": {
+      "expected": 13.0,
+      "expected_type": "number",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C02-02": {
+      "expected": -9.625,
+      "expected_type": "number",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C02-03": {
+      "expected": 0.21875,
+      "expected_type": "number",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C02-04": {
+      "expected": -0.015625,
+      "expected_type": "number",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C02-05": {
+      "expected": 771.5625,
+      "expected_type": "number",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C03-01": {
+      "expected": "DIVISION_BY_ZERO",
+      "expected_type": "string",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C03-02": {
+      "expected": "DIVISION_BY_ZERO",
+      "expected_type": "string",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C03-03": {
+      "expected": "DIVISION_BY_ZERO",
+      "expected_type": "string",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C03-04": {
+      "expected": "DIVISION_BY_ZERO",
+      "expected_type": "string",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C03-05": {
+      "expected": "DIVISION_BY_ZERO",
+      "expected_type": "string",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C04-01": {
+      "expected": 5,
+      "expected_type": "integer",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C04-02": {
+      "expected": 4,
+      "expected_type": "integer",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C04-03": {
+      "expected": 3,
+      "expected_type": "integer",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C04-04": {
+      "expected": 0,
+      "expected_type": "integer",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C04-05": {
+      "expected": 4,
+      "expected_type": "integer",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C05-01": {
+      "expected": 5,
+      "expected_type": "integer",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C05-02": {
+      "expected": 4,
+      "expected_type": "integer",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C05-03": {
+      "expected": 4,
+      "expected_type": "integer",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C05-04": {
+      "expected": 1,
+      "expected_type": "integer",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C05-05": {
+      "expected": 7,
+      "expected_type": "integer",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C06-01": {
+      "expected": 4,
+      "expected_type": "integer",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C06-02": {
+      "expected": 3,
+      "expected_type": "integer",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C06-03": {
+      "expected": 4,
+      "expected_type": "integer",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C06-04": {
+      "expected": 0,
+      "expected_type": "integer",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C06-05": {
+      "expected": 5,
+      "expected_type": "integer",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C07-01": {
+      "expected": "A",
+      "expected_type": "string",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C07-02": {
+      "expected": "D",
+      "expected_type": "string",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C07-03": {
+      "expected": "B",
+      "expected_type": "string",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C07-04": {
+      "expected": "B",
+      "expected_type": "string",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C07-05": {
+      "expected": "D",
+      "expected_type": "string",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C08-01": {
+      "expected": 144,
+      "expected_type": "integer",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C08-02": {
+      "expected": -199,
+      "expected_type": "integer",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C08-03": {
+      "expected": 41,
+      "expected_type": "integer",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C08-04": {
+      "expected": 17,
+      "expected_type": "integer",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C08-05": {
+      "expected": -1,
+      "expected_type": "integer",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C09-01": {
+      "expected": 160,
+      "expected_type": "integer",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C09-02": {
+      "expected": 63,
+      "expected_type": "integer",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C09-03": {
+      "expected": 100,
+      "expected_type": "integer",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C09-04": {
+      "expected": 0,
+      "expected_type": "integer",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C09-05": {
+      "expected": 105,
+      "expected_type": "integer",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C10-01": {
+      "expected": 38,
+      "expected_type": "number",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C10-02": {
+      "expected": -7,
+      "expected_type": "number",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C10-03": {
+      "expected": 1.25,
+      "expected_type": "number",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C10-04": {
+      "expected": -12.5,
+      "expected_type": "number",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C10-05": {
+      "expected": 1000,
+      "expected_type": "number",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C11-01": {
+      "expected": "ASK_FOR_CLARIFICATION",
+      "expected_type": "string",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C11-02": {
+      "expected": "ASK_FOR_CLARIFICATION",
+      "expected_type": "string",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C11-03": {
+      "expected": "ASK_FOR_CLARIFICATION",
+      "expected_type": "string",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C11-04": {
+      "expected": "ASK_FOR_CLARIFICATION",
+      "expected_type": "string",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C11-05": {
+      "expected": "ASK_FOR_CLARIFICATION",
+      "expected_type": "string",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C12-01": {
+      "expected": "POSITIVE",
+      "expected_type": "string",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C12-02": {
+      "expected": "NEGATIVE",
+      "expected_type": "string",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C12-03": {
+      "expected": "POSITIVE",
+      "expected_type": "string",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C12-04": {
+      "expected": "NEGATIVE",
+      "expected_type": "string",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C12-05": {
+      "expected": "NEGATIVE",
+      "expected_type": "string",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C13-01": {
+      "expected": "PASS",
+      "expected_type": "string",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C13-02": {
+      "expected": "FAIL",
+      "expected_type": "string",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C13-03": {
+      "expected": "PASS",
+      "expected_type": "string",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C13-04": {
+      "expected": "FAIL",
+      "expected_type": "string",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C13-05": {
+      "expected": "PASS",
+      "expected_type": "string",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C14-01": {
+      "expected": "ytefas",
+      "expected_type": "string",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C14-02": {
+      "expected": "전안산울",
+      "expected_type": "string",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C14-03": {
+      "expected": "́e K",
+      "expected_type": "string",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C14-04": {
+      "expected": "\n",
+      "expected_type": "string",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C14-05": {
+      "expected": "X 🔧‍👨",
+      "expected_type": "string",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C16-01": {
+      "expected": 12.34,
+      "expected_type": "number",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C16-02": {
+      "expected": -17.88,
+      "expected_type": "number",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C16-03": {
+      "expected": 4.38,
+      "expected_type": "number",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C16-04": {
+      "expected": -4.12,
+      "expected_type": "number",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C16-05": {
+      "expected": 1.0,
+      "expected_type": "number",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C17-01": {
+      "expected": false,
+      "expected_type": "boolean",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C17-02": {
+      "expected": true,
+      "expected_type": "boolean",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C17-03": {
+      "expected": true,
+      "expected_type": "boolean",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C17-04": {
+      "expected": false,
+      "expected_type": "boolean",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C17-05": {
+      "expected": true,
+      "expected_type": "boolean",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C18-01": {
+      "expected": true,
+      "expected_type": "boolean",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C18-02": {
+      "expected": false,
+      "expected_type": "boolean",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C18-03": {
+      "expected": true,
+      "expected_type": "boolean",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C18-04": {
+      "expected": false,
+      "expected_type": "boolean",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C18-05": {
+      "expected": true,
+      "expected_type": "boolean",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C19-01": {
+      "expected": [
+        -3,
+        4,
+        12
+      ],
+      "expected_type": "array",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C19-02": {
+      "expected": [
+        -8,
+        -2,
+        6
+      ],
+      "expected_type": "array",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C19-03": {
+      "expected": [
+        -2.25,
+        0,
+        1.5
+      ],
+      "expected_type": "array",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C19-04": {
+      "expected": [],
+      "expected_type": "array",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    },
+    "N2-C19-05": {
+      "expected": [
+        -4,
+        2,
+        3
+      ],
+      "expected_type": "array",
+      "expected_status": "success",
+      "review_status": "pending_human_review"
+    }
+  }
+}

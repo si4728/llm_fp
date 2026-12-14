@@ -1,0 +1,22 @@
+{
+  "dataset_id": "delegation-evaluation-v1",
+  "status": "frozen",
+  "scope": "Current A-D architecture; Experiment_1_Implementation_Request.md excluded.",
+  "generated_at": "2026-11-08T04:20:50.527577+00:00",
+  "file": "cases/delegation_evaluation_v1.json",
+  "sha256": "e3a8a2e522c25678953f3897737c5891222beb10d0ffa626e18f78d32d0da8fa",
+  "unique_cases": 90,
+  "base_functions": 18,
+  "variants_per_function": 5,
+  "variant_counts": {
+    "normal": 36,
+    "paraphrase": 18,
+    "boundary": 18,
+    "stress": 18
+  },
+  "oracle_only_fields": [
+    "oracle_case_id",
+    "oracle_payload",
+    "contract"
+  ]
+}

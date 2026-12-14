@@ -1,1 +1,3 @@
-pytest>=8,<10
+# Core code uses the Python standard library; YAML configurations need PyYAML.
+PyYAML>=6,<7
+# Install llama-cpp-python separately with CUDA enabled; see GPU_SERVER_GUIDE.md.

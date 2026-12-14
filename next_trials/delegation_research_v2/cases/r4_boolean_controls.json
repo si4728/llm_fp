@@ -1,0 +1,44 @@
+[
+  {
+    "case_id": "R4-C17-control-1",
+    "oracle_case_id": "C17",
+    "request": "JSON 불리언 입력을 사용하여 괄호 식 (a AND b) OR c를 평가하고 JSON 불리언 하나를 반환하세요.",
+    "payload": {
+      "a": false,
+      "b": false,
+      "c": true
+    },
+    "contract": {
+      "function_type": "boolean_expression",
+      "expected_type": "boolean",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": true,
+    "preferred_tool": "boolean_expression",
+    "family_id": "C17",
+    "known_finite_domain": true
+  },
+  {
+    "case_id": "R4-C17-control-2",
+    "oracle_case_id": "C17",
+    "request": "JSON 불리언 입력을 사용하여 괄호 식 (a AND b) OR c를 평가하고 JSON 불리언 하나를 반환하세요.",
+    "payload": {
+      "a": true,
+      "b": false,
+      "c": false
+    },
+    "contract": {
+      "function_type": "boolean_expression",
+      "expected_type": "boolean",
+      "expected_status": "success",
+      "comparison": "oracle_value_and_declared_json_type",
+      "variant_type": "normal"
+    },
+    "expected": false,
+    "preferred_tool": "boolean_expression",
+    "family_id": "C17",
+    "known_finite_domain": true
+  }
+]

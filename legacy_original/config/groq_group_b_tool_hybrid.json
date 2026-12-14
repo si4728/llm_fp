@@ -1,0 +1,36 @@
+{
+  "experiment_id": "FD-GROQ-B",
+  "run_id": "group-b-tool-hybrid-groq-openai-gpt-oss-120b-001",
+  "phase": "main",
+  "experimental_group": "B",
+  "execution_mode": "hybrid",
+  "prompt_version": "hybrid-v3",
+  "case_file": "cases/delegation_improved_cases.json",
+  "raw_dir": "results/raw",
+  "repeats": 5,
+  "shuffle_seed": 42,
+  "skip_failed_on_resume": false,
+  "models": [
+    {
+      "model": "openai/gpt-oss-120b",
+      "provider": "groq",
+      "base_url": "https://api.groq.com/openai/v1",
+      "max_retries": 10,
+      "max_retry_delay_seconds": 60,
+      "max_quota_retry_seconds": 600,
+      "timeout": 180,
+      "use_json_object": false,
+      "reasoning_effort": "low",
+      "include_reasoning": false,
+      "minimum_completion_tokens": 512
+    }
+  ],
+  "quality_thresholds": {
+    "oracle_correctness_min": 0.85,
+    "validator_accuracy_min": 0.85,
+    "validator_false_positive_rate_max": 0.10,
+    "error_rate_max": 0.05,
+    "consistency_mean_min": 0.90,
+    "repeats_per_case_min": 5
+  }
+}
